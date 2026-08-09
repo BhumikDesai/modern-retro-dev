@@ -1,57 +1,41 @@
 import { useEffect, useState } from "react";
 import { terminalLines } from "@/data/portfolio";
 
-type Rendered = { cmd: string; out: string; cmdDone: boolean; outDone: boolean };
+/** Flat list of things to type, in order. */
+const steps = terminalLines.flatMap((line, i) => [
+  { line: i, kind: "cmd" as const, text: line.cmd },
+  { line: i, kind: "out" as const, text: line.out },
+]);
 
-const SPEED = 38;
+const CHAR_MS = 45;
+const PAUSE_MS = 350;
 
 /** Retro terminal with a command-line typing animation. */
 export function TerminalCard() {
-  const [text, setText] = useState<Rendered[]>([]);
+  const [step, setStep] = useState(0);
+  const [chars, setChars] = useState(0);
 
   useEffect(() => {
-    let cancelled = false;
-    const script: { i: number; field: "cmd" | "out"; char: number }[] = [];
-    terminalLines.forEach((_, i) => {
-      script.push({ i, field: "cmd", char: 0 }, { i, field: "out", char: 0 });
-    });
+    if (step >= steps.length) return;
+    const current = steps[step]!;
+    if (chars < current.text.length) {
+      const t = setTimeout(() => setChars((c) => c + 1), CHAR_MS);
+      return () => clearTimeout(t);
+    }
+    const t = setTimeout(() => {
+      setStep((s) => s + 1);
+      setChars(0);
+    }, PAUSE_MS);
+    return () => clearTimeout(t);
+  }, [step, chars]);
 
-    const base: Rendered[] = terminalLines.map(() => ({
-      cmd: "",
-      out: "",
-      cmdDone: false,
-      outDone: false,
-    }));
-    setText(base);
-
-    let step = 0;
-    let char = 0;
-
-    const tick = () => {
-      if (cancelled || step >= script.length) return;
-      const { i, field } = script[step]!;
-      const full = terminalLines[i]![field];
-      char += 1;
-      setText((prev) => {
-        const next = prev.map((r) => ({ ...r }));
-        next[i]![field] = full.slice(0, char);
-        if (char >= full.length) next[i]![field === "cmd" ? "cmdDone" : "outDone"] = true;
-        return next;
-      });
-      if (char >= full.length) {
-        step += 1;
-        char = 0;
-        setTimeout(tick, 320);
-      } else {
-        setTimeout(tick, SPEED);
-      }
-    };
-    const start = setTimeout(tick, 500);
-    return () => {
-      cancelled = true;
-      clearTimeout(start);
-    };
-  }, []);
+  const typed = (lineIndex: number, kind: "cmd" | "out") => {
+    const idx = steps.findIndex((s) => s.line === lineIndex && s.kind === kind);
+    if (idx < step) return { text: steps[idx]!.text, active: false, started: true };
+    if (idx === step)
+      return { text: steps[idx]!.text.slice(0, chars), active: true, started: true };
+    return { text: "", active: false, started: false };
+  };
 
   return (
     <div className="brut overflow-hidden rounded-3xl bg-terminal">
@@ -67,27 +51,32 @@ export function TerminalCard() {
         <span className="w-8" />
       </div>
       <div className="space-y-3 p-4 font-mono text-xs leading-relaxed sm:p-6 sm:text-sm">
-        {text.map((line, i) => (
-          <div key={i}>
-            <p className="text-terminal-foreground">
-              <span className="opacity-70">$ </span>
-              {line.cmd}
-              {!line.cmdDone && line.cmd.length > 0 ? (
-                <span className="animate-blink">▌</span>
-              ) : null}
-            </p>
-            {line.cmdDone ? (
-              <p className="text-primary-foreground">
-                {line.out}
-                {!line.outDone ? <span className="animate-blink">▌</span> : null}
+        {terminalLines.map((_, i) => {
+          const cmd = typed(i, "cmd");
+          const out = typed(i, "out");
+          if (!cmd.started) return null;
+          return (
+            <div key={i}>
+              <p className="text-terminal-foreground">
+                <span className="opacity-70">$ </span>
+                {cmd.text}
+                {cmd.active ? <span className="animate-blink">▌</span> : null}
               </p>
-            ) : null}
-          </div>
-        ))}
-        <p className="text-terminal-foreground">
-          <span className="opacity-70">guest@bhumik:~$</span>{" "}
-          <span className="animate-blink">▌</span>
-        </p>
+              {out.started ? (
+                <p className="text-primary-foreground">
+                  {out.text}
+                  {out.active ? <span className="animate-blink">▌</span> : null}
+                </p>
+              ) : null}
+            </div>
+          );
+        })}
+        {step >= steps.length ? (
+          <p className="text-terminal-foreground">
+            <span className="opacity-70">guest@bhumik:~$</span>{" "}
+            <span className="animate-blink">▌</span>
+          </p>
+        ) : null}
       </div>
     </div>
   );
