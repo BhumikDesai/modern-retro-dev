@@ -1,24 +1,64 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/portfolio/Navbar";
+import { Hero } from "@/components/portfolio/Hero";
+import { Experience } from "@/components/portfolio/Experience";
+import { Projects } from "@/components/portfolio/Projects";
+import { Skills } from "@/components/portfolio/Skills";
+import { Education } from "@/components/portfolio/Education";
+import { Achievements } from "@/components/portfolio/Achievements";
+import { Blog } from "@/components/portfolio/Blog";
+import { Contact } from "@/components/portfolio/Contact";
+import { Footer } from "@/components/portfolio/Footer";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const title = "Bhumik Desai — Full Stack Developer & AI/ML Student";
+const description =
+  "Portfolio of Bhumik Desai, CSE (AI/ML) student at VSSUT Burla building full-stack MERN applications, IoT systems and AI-powered products.";
+
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "profile" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Bhumik Desai",
+          jobTitle: "Full Stack Developer",
+          description,
+          alumniOf: "Veer Surendra Sai University of Technology (VSSUT), Burla",
+          address: { "@type": "PostalAddress", addressRegion: "Odisha", addressCountry: "IN" },
+        }),
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <main className="space-y-6 px-3 py-6 sm:space-y-8 sm:px-6 sm:py-8 lg:space-y-10">
+        <Hero />
+        <Experience />
+        <Projects />
+        <Skills />
+        <Education />
+        <Achievements />
+        <Blog />
+        <Contact />
+        <Footer />
+      </main>
     </div>
   );
 }
