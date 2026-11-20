@@ -15,7 +15,7 @@ export function Hero() {
     <section id="home" className="mx-auto w-full max-w-7xl">
       <div className="grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)] lg:gap-8">
         {/* Left: identity card */}
-        <div className="brut brut-hover rounded-4xl bg-card p-6 text-center sm:p-8">
+        <div className="opening-identity brut brut-hover rounded-4xl bg-card p-6 text-center sm:p-8">
           <img
             src={profileImg}
             alt="Portrait illustration of Bhumik Desai"
@@ -74,7 +74,7 @@ export function Hero() {
                   aria-label={label}
                   target={href.startsWith("mailto:") ? undefined : "_blank"}
                   rel="noreferrer"
-                  className="brut-sm brut-press grid h-11 w-11 place-items-center rounded-full bg-card"
+                  className="social-link brut-sm brut-press grid h-11 w-11 place-items-center rounded-full bg-card"
                 >
                   <Icon size={18} strokeWidth={2.5} />
                 </a>
@@ -85,7 +85,7 @@ export function Hero() {
 
         {/* Right: intro + terminal */}
         <div className="grid gap-6 lg:gap-8">
-          <div className="brut rounded-4xl bg-lemon p-6 sm:p-9">
+          <div className="opening-copy brut rounded-4xl bg-lemon p-6 sm:p-9">
             <p className="brut-sm inline-block rounded-full bg-card px-3 py-1 font-mono text-[11px] font-bold uppercase">
               {profile.tagline}
             </p>
@@ -104,7 +104,9 @@ export function Hero() {
             </p>
           </div>
 
-          <TerminalCard />
+          <div className="opening-terminal">
+            <TerminalCard />
+          </div>
         </div>
       </div>
     </section>

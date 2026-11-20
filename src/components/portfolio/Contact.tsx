@@ -41,7 +41,7 @@ export function Contact() {
             <li>
               <a
                 href={`mailto:${links.email}`}
-                className="brut brut-hover flex items-center gap-3 rounded-2xl bg-card px-4 py-3 text-sm font-extrabold"
+                className="social-link brut brut-hover flex items-center gap-3 rounded-2xl bg-card px-4 py-3 text-sm font-extrabold"
               >
                 <Mail size={18} strokeWidth={2.5} /> {links.email}
               </a>
@@ -51,7 +51,7 @@ export function Contact() {
                 href={links.github}
                 target="_blank"
                 rel="noreferrer"
-                className="brut brut-hover flex items-center gap-3 rounded-2xl bg-bubblegum px-4 py-3 text-sm font-extrabold"
+                className="social-link brut brut-hover flex items-center gap-3 rounded-2xl bg-bubblegum px-4 py-3 text-sm font-extrabold"
               >
                 <Github size={18} strokeWidth={2.5} /> GitHub
               </a>
@@ -61,7 +61,7 @@ export function Contact() {
                 href={links.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="brut brut-hover flex items-center gap-3 rounded-2xl bg-mint px-4 py-3 text-sm font-extrabold"
+                className="social-link brut brut-hover flex items-center gap-3 rounded-2xl bg-mint px-4 py-3 text-sm font-extrabold"
               >
                 <Linkedin size={18} strokeWidth={2.5} /> LinkedIn
               </a>

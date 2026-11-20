@@ -28,7 +28,7 @@ export function Footer() {
                 aria-label={label}
                 target={href.startsWith("mailto:") ? undefined : "_blank"}
                 rel="noreferrer"
-                className="brut-sm brut-press grid h-10 w-10 place-items-center rounded-full bg-card"
+                className="social-link brut-sm brut-press grid h-10 w-10 place-items-center rounded-full bg-card"
               >
                 <Icon size={16} strokeWidth={2.5} />
               </a>

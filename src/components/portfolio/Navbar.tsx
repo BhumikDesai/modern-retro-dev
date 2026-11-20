@@ -22,7 +22,7 @@ export function Navbar() {
     : "—";
 
   return (
-    <header className="sticky top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-6">
+    <header className="opening-nav sticky top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-6">
       <nav className="brut mx-auto w-full max-w-7xl rounded-3xl bg-grape px-4 py-3 sm:px-6 sm:py-4">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 lg:flex lg:justify-between">
           <a
