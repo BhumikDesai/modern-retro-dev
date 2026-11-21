@@ -24,11 +24,14 @@ export const profile = {
 
 export const links = {
   email: "REPLACE_ME@example.com",
-  github: "REPLACE_ME_GITHUB_URL",
-  linkedin: "REPLACE_ME_LINKEDIN_URL",
+  github: "https://github.com/BhumikDesai",
+  linkedin: "https://www.linkedin.com/in/bhumik-desai-48096b311/",
   leetcode: "REPLACE_ME_LEETCODE_URL",
+  instagram: "https://www.instagram.com/bhumik__desai1508/?hl=en",
   resume: "REPLACE_ME_RESUME_PDF_URL",
 };
+
+export const isConfiguredLink = (url: string) => !url.includes("REPLACE_ME");
 
 export const navItems = [
   { label: "HOME", href: "#home" },

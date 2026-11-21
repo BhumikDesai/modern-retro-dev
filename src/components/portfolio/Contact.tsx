@@ -1,12 +1,19 @@
 import { useState, type FormEvent } from "react";
-import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
-import { links } from "@/data/portfolio";
+import { ArrowRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
+import { isConfiguredLink, links } from "@/data/portfolio";
 
 const fields = [
   { name: "name", label: "Name", type: "text", placeholder: "Your name" },
   { name: "email", label: "Email", type: "email", placeholder: "you@example.com" },
   { name: "subject", label: "Subject", type: "text", placeholder: "What's this about?" },
 ] as const;
+
+const socialLinks = [
+  { label: "Email", href: `mailto:${links.email}`, Icon: Mail, color: "bg-card" },
+  { label: "GitHub", href: links.github, Icon: Github, color: "bg-bubblegum" },
+  { label: "LinkedIn", href: links.linkedin, Icon: Linkedin, color: "bg-mint" },
+  { label: "Instagram", href: links.instagram, Icon: Instagram, color: "bg-tangerine" },
+].filter(({ href }) => isConfiguredLink(href));
 
 export function Contact() {
   const [sent, setSent] = useState(false);
@@ -37,36 +44,23 @@ export function Contact() {
             to reach out.
           </p>
 
-          <ul className="mt-8 grid gap-3">
-            <li>
-              <a
-                href={`mailto:${links.email}`}
-                className="social-link brut brut-hover flex items-center gap-3 rounded-2xl bg-card px-4 py-3 text-sm font-extrabold"
-              >
-                <Mail size={18} strokeWidth={2.5} /> {links.email}
-              </a>
-            </li>
-            <li>
-              <a
-                href={links.github}
-                target="_blank"
-                rel="noreferrer"
-                className="social-link brut brut-hover flex items-center gap-3 rounded-2xl bg-bubblegum px-4 py-3 text-sm font-extrabold"
-              >
-                <Github size={18} strokeWidth={2.5} /> GitHub
-              </a>
-            </li>
-            <li>
-              <a
-                href={links.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="social-link brut brut-hover flex items-center gap-3 rounded-2xl bg-mint px-4 py-3 text-sm font-extrabold"
-              >
-                <Linkedin size={18} strokeWidth={2.5} /> LinkedIn
-              </a>
-            </li>
-          </ul>
+          {socialLinks.length > 0 ? (
+            <ul className="mt-8 grid gap-3">
+              {socialLinks.map(({ label, href, Icon, color }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    target={href.startsWith("mailto:") ? undefined : "_blank"}
+                    rel="noreferrer"
+                    className={`social-link brut brut-hover flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-extrabold ${color}`}
+                  >
+                    <Icon size={18} strokeWidth={2.5} />
+                    {label === "Email" ? links.email : label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </div>
 
         <form onSubmit={handleSubmit} className="brut rounded-3xl bg-bubblegum p-5 sm:p-7">

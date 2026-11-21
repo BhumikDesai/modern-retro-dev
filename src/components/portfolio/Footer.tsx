@@ -1,12 +1,15 @@
-import { Github, Linkedin, Mail, Code2 } from "lucide-react";
-import { links } from "@/data/portfolio";
+import { Github, Instagram, Linkedin, Mail, Code2 } from "lucide-react";
+import { isConfiguredLink, links } from "@/data/portfolio";
 
 const socials = [
   { label: "GitHub", href: links.github, Icon: Github },
   { label: "LinkedIn", href: links.linkedin, Icon: Linkedin },
   { label: "Email", href: `mailto:${links.email}`, Icon: Mail },
   { label: "LeetCode", href: links.leetcode, Icon: Code2 },
+  { label: "Instagram", href: links.instagram, Icon: Instagram },
 ];
+
+const configuredSocials = socials.filter(({ href }) => isConfiguredLink(href));
 
 export function Footer() {
   return (
@@ -20,21 +23,23 @@ export function Footer() {
             Built with React, Tailwind CSS &amp; lots of ☕
           </p>
         </div>
-        <ul className="flex justify-center gap-2 sm:justify-end">
-          {socials.map(({ label, href, Icon }) => (
-            <li key={label}>
-              <a
-                href={href}
-                aria-label={label}
-                target={href.startsWith("mailto:") ? undefined : "_blank"}
-                rel="noreferrer"
-                className="social-link brut-sm brut-press grid h-10 w-10 place-items-center rounded-full bg-card"
-              >
-                <Icon size={16} strokeWidth={2.5} />
-              </a>
-            </li>
-          ))}
-        </ul>
+        {configuredSocials.length > 0 ? (
+          <ul className="flex justify-center gap-2 sm:justify-end">
+            {configuredSocials.map(({ label, href, Icon }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  aria-label={label}
+                  target={href.startsWith("mailto:") ? undefined : "_blank"}
+                  rel="noreferrer"
+                  className="social-link brut-sm brut-press grid h-10 w-10 place-items-center rounded-full bg-card"
+                >
+                  <Icon size={16} strokeWidth={2.5} />
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </div>
     </footer>
   );

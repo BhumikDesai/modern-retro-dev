@@ -1,0 +1,5 @@
+- [x] Add a branded opening sequence and Instagram profile placement.
+- [x] Apply the supplied GitHub profile URL.
+- [x] Apply the supplied LinkedIn profile URL.
+- [x] Apply the supplied Instagram profile URL.
+- [x] Verify the portfolio and complete the final project checks.

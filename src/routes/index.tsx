@@ -47,6 +47,16 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="min-h-screen bg-background">
+      <div className="opening-splash" aria-hidden="true">
+        <div className="opening-splash__identity">
+          <span className="opening-splash__mark">BD</span>
+          <p className="opening-splash__name">Bhumik Desai</p>
+          <div className="opening-splash__progress">
+            <span />
+          </div>
+          <p className="opening-splash__label">PORTFOLIO / 2026</p>
+        </div>
+      </div>
       <Navbar />
       <main className="space-y-6 px-3 py-6 sm:space-y-8 sm:px-6 sm:py-8 lg:space-y-10">
         <Hero />

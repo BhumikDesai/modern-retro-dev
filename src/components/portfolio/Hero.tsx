@@ -1,6 +1,6 @@
-import { Download, Github, Linkedin, Mail, Code2, Send } from "lucide-react";
+import { Download, Github, Instagram, Linkedin, Mail, Code2, Send } from "lucide-react";
 import profileImg from "@/assets/profile.jpg";
-import { profile, links } from "@/data/portfolio";
+import { isConfiguredLink, profile, links } from "@/data/portfolio";
 import { TerminalCard } from "./Terminal";
 
 const socials = [
@@ -8,7 +8,10 @@ const socials = [
   { label: "LinkedIn", href: links.linkedin, Icon: Linkedin },
   { label: "Email", href: `mailto:${links.email}`, Icon: Mail },
   { label: "LeetCode", href: links.leetcode, Icon: Code2 },
+  { label: "Instagram", href: links.instagram, Icon: Instagram },
 ];
+
+const configuredSocials = socials.filter(({ href }) => isConfiguredLink(href));
 
 export function Hero() {
   return (
@@ -66,21 +69,23 @@ export function Hero() {
             </a>
           </div>
 
-          <ul className="mt-6 flex flex-wrap justify-center gap-3">
-            {socials.map(({ label, href, Icon }) => (
-              <li key={label}>
-                <a
-                  href={href}
-                  aria-label={label}
-                  target={href.startsWith("mailto:") ? undefined : "_blank"}
-                  rel="noreferrer"
-                  className="social-link brut-sm brut-press grid h-11 w-11 place-items-center rounded-full bg-card"
-                >
-                  <Icon size={18} strokeWidth={2.5} />
-                </a>
-              </li>
-            ))}
-          </ul>
+          {configuredSocials.length > 0 ? (
+            <ul className="mt-6 flex flex-wrap justify-center gap-3">
+              {configuredSocials.map(({ label, href, Icon }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    aria-label={label}
+                    target={href.startsWith("mailto:") ? undefined : "_blank"}
+                    rel="noreferrer"
+                    className="social-link brut-sm brut-press grid h-11 w-11 place-items-center rounded-full bg-card"
+                  >
+                    <Icon size={18} strokeWidth={2.5} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </div>
 
         {/* Right: intro + terminal */}
