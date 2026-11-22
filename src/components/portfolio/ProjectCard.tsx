@@ -1,4 +1,7 @@
-import { ExternalLink, Github } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ExternalLink, Github } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { Button } from "@/components/ui/button";
+import { isConfiguredLink } from "@/data/portfolio";
 import type { projects } from "@/data/portfolio";
 import { accentBg } from "./accents";
 import { cn } from "@/lib/utils";
@@ -12,15 +15,15 @@ export function ProjectCard({ project }: { project: Project }) {
       <div className="flex flex-1 flex-col p-6">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3">
           <h3 className="display-italic text-2xl leading-tight">{project.name}</h3>
-          <a
-            href={project.demo}
-            aria-label={`Open ${project.name} live demo`}
-            target="_blank"
-            rel="noreferrer"
-            className="brut-sm brut-press grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground"
-          >
-            <ExternalLink size={16} strokeWidth={3} />
-          </a>
+          <Button asChild size="icon" className="brut-sm h-10 w-10 shrink-0 rounded-xl">
+            <Link
+              to="/projects/$projectSlug"
+              params={{ projectSlug: project.slug }}
+              aria-label={`Open ${project.name} project details`}
+            >
+              <ArrowUpRight size={16} strokeWidth={3} />
+            </Link>
+          </Button>
         </div>
         <p className="brut-sm mt-3 inline-block self-start rounded-full bg-bubblegum px-3 py-1 text-[11px] font-extrabold uppercase">
           {project.category}
@@ -41,23 +44,30 @@ export function ProjectCard({ project }: { project: Project }) {
           {project.description}
         </p>
 
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noreferrer"
-            className="brut-sm brut-press flex flex-1 items-center justify-center gap-2 rounded-full bg-card px-4 py-2.5 text-xs font-extrabold uppercase"
-          >
-            <Github size={16} strokeWidth={2.5} /> GitHub
-          </a>
-          <a
-            href={project.demo}
-            target="_blank"
-            rel="noreferrer"
-            className="brut-sm brut-press flex flex-1 items-center justify-center gap-2 rounded-full bg-mint px-4 py-2.5 text-xs font-extrabold uppercase"
-          >
-            <ExternalLink size={16} strokeWidth={2.5} /> Live Demo
-          </a>
+        <div className="mt-6 grid gap-3">
+          <Button asChild className="brut-sm rounded-full bg-mint text-xs font-extrabold uppercase text-foreground hover:bg-mint/90">
+            <Link to="/projects/$projectSlug" params={{ projectSlug: project.slug }}>
+              View project details <ArrowRight aria-hidden="true" />
+            </Link>
+          </Button>
+          {isConfiguredLink(project.github) || isConfiguredLink(project.demo) ? (
+            <div className="flex flex-col gap-3 sm:flex-row">
+              {isConfiguredLink(project.github) ? (
+                <Button asChild variant="outline" className="brut-sm flex-1 rounded-full bg-card text-xs font-extrabold uppercase">
+                  <a href={project.github} target="_blank" rel="noreferrer">
+                    <Github size={16} aria-hidden="true" /> GitHub
+                  </a>
+                </Button>
+              ) : null}
+              {isConfiguredLink(project.demo) ? (
+                <Button asChild variant="outline" className="brut-sm flex-1 rounded-full bg-card text-xs font-extrabold uppercase">
+                  <a href={project.demo} target="_blank" rel="noreferrer">
+                    <ExternalLink size={16} aria-hidden="true" /> Live demo
+                  </a>
+                </Button>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       </div>
     </article>

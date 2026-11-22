@@ -10,3 +10,5 @@
 <!-- LOVABLE:END -->
 
 - Keep the Node-only REST starter separate from the edge-compatible portfolio app so database drivers can be added on a Node host without entering the web bundle.
+- Keep portfolio showcase features in small data-driven components under `src/components/portfolio` so each interaction remains focused and editable.
+- Keep project detail pages on one slug-based route backed by the central project data, so every project shares a consistent editable layout.

@@ -8,6 +8,7 @@ import { Education } from "@/components/portfolio/Education";
 import { Achievements } from "@/components/portfolio/Achievements";
 import { Blog } from "@/components/portfolio/Blog";
 import { Contact } from "@/components/portfolio/Contact";
+import { BuildBoard } from "@/components/portfolio/BuildBoard";
 import { Footer } from "@/components/portfolio/Footer";
 
 const title = "Bhumik Desai — Full Stack Developer & AI/ML Student";
@@ -67,6 +68,7 @@ function Index() {
         <Achievements />
         <Blog />
         <Contact />
+        <BuildBoard />
         <Footer />
       </main>
     </div>
