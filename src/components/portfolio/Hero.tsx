@@ -19,13 +19,15 @@ export function Hero() {
       <div className="grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)] lg:gap-8">
         {/* Left: identity card */}
         <div className="opening-identity brut brut-hover rounded-4xl bg-card p-6 text-center sm:p-8">
-          <img
-            src={profileImg}
-            alt="Portrait illustration of Bhumik Desai"
-            width={816}
-            height={816}
-            className="brut mx-auto h-40 w-40 rounded-full object-cover sm:h-48 sm:w-48"
-          />
+          <div className="profile-photo-stage">
+            <img
+              src={profileImg}
+              alt="Illustrated profile portrait of Bhumik Desai"
+              width={816}
+              height={816}
+              className="brut relative z-10 h-40 w-40 rounded-full object-cover sm:h-48 sm:w-48"
+            />
+          </div>
           <h1 className="display-italic mt-6 text-3xl uppercase sm:text-4xl">
             {profile.name}
           </h1>

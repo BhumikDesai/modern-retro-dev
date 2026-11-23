@@ -1,5 +1,7 @@
+import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { Navbar } from "@/components/portfolio/Navbar";
+import { CommandPalette } from "@/components/portfolio/CommandPalette";
 import { Hero } from "@/components/portfolio/Hero";
 import { Experience } from "@/components/portfolio/Experience";
 import { Projects } from "@/components/portfolio/Projects";
@@ -46,6 +48,8 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  const [commandOpen, setCommandOpen] = useState(false);
+
   return (
     <div className="min-h-screen bg-background">
       <div className="opening-splash" aria-hidden="true">
@@ -58,7 +62,8 @@ function Index() {
           <p className="opening-splash__label">PORTFOLIO / 2026</p>
         </div>
       </div>
-      <Navbar />
+      <Navbar onOpenCommand={() => setCommandOpen(true)} />
+      <CommandPalette open={commandOpen} onOpenChange={setCommandOpen} />
       <main className="space-y-6 px-3 py-6 sm:space-y-8 sm:px-6 sm:py-8 lg:space-y-10">
         <Hero />
         <Experience />

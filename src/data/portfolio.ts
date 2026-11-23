@@ -104,7 +104,7 @@ export const projects: {
     name: "ShopFlow",
     category: "E-Commerce Platform",
     goal: "Deliver a complete online shopping flow, from account access and catalog browsing to orders and online payments.",
-    role: "Full Stack Developer",
+    role: "Developer",
     tech: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Razorpay", "Tailwind CSS"],
     description:
       "Full-stack e-commerce platform with authentication, product management, cart, orders and online payment integration.",
@@ -117,7 +117,7 @@ export const projects: {
     name: "Petiole",
     category: "Alumni Mentorship Platform",
     goal: "Connect students with alumni for mentorship, career guidance and professional networking.",
-    role: "Full Stack Developer",
+    role: "Developer",
     tech: ["React", "Node.js", "MongoDB", "Express.js"],
     description:
       "An alumni mentorship platform designed to connect students with alumni for guidance, networking and career opportunities.",
@@ -130,7 +130,7 @@ export const projects: {
     name: "Smart Ambulance Routing System",
     category: "Emergency Tech",
     goal: "Find efficient routes that can help reduce emergency response time.",
-    role: "Full Stack Developer",
+    role: "Developer",
     tech: ["React", "Node.js", "Maps API", "Routing"],
     description:
       "A smart routing solution designed to identify efficient ambulance routes and reduce emergency response time.",
@@ -143,7 +143,7 @@ export const projects: {
     name: "Smart Bin IoT",
     category: "IoT / Cloud",
     goal: "Monitor waste-bin capacity and help improve collection efficiency.",
-    role: "Full Stack Developer",
+    role: "Developer",
     tech: ["IoT", "AWS IoT Core", "Python", "Sensors"],
     description:
       "An IoT-based smart waste management system for monitoring waste-bin capacity and improving collection efficiency.",
@@ -156,7 +156,7 @@ export const projects: {
     name: "Smart Schedule Management System",
     category: "Productivity Web App",
     goal: "Make academic and personal schedules easier to organize in one place.",
-    role: "Full Stack Developer",
+    role: "Developer",
     tech: ["React", "Node.js", "MongoDB"],
     description:
       "A scheduling platform designed to organize academic and personal schedules efficiently.",
@@ -169,7 +169,7 @@ export const projects: {
     name: "Sustainability Project — Team Eternum",
     category: "Sustainability / Hackathon",
     goal: "Use technology to address practical environmental challenges.",
-    role: "Full Stack Developer",
+    role: "Developer",
     tech: ["Web Development", "IoT", "Data"],
     description:
       "A sustainability-focused project developed to address real-world environmental challenges using technology.",

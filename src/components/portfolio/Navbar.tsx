@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Menu, X, Terminal } from "lucide-react";
+import { Menu, Search, X, Terminal } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { navItems } from "@/data/portfolio";
 import { cn } from "@/lib/utils";
 
@@ -13,7 +14,7 @@ function useClock() {
   return now;
 }
 
-export function Navbar() {
+export function Navbar({ onOpenCommand }: { onOpenCommand: () => void }) {
   const [open, setOpen] = useState(false);
   const now = useClock();
 
@@ -53,6 +54,20 @@ export function Navbar() {
               <Terminal size={14} strokeWidth={3} />
               {stamp}
             </span>
+            <Button
+              type="button"
+              size="icon"
+              variant="outline"
+              aria-label="Open quick search"
+              onClick={onOpenCommand}
+              className="brut-sm brut-press h-11 w-11 rounded-full bg-card md:w-auto md:px-3"
+            >
+              <Search aria-hidden="true" strokeWidth={3} />
+              <span className="hidden text-xs font-extrabold uppercase md:inline">Search</span>
+              <kbd className="hidden rounded border border-border px-1.5 py-0.5 font-mono text-[10px] font-bold lg:inline">
+                ⌘ K
+              </kbd>
+            </Button>
             <button
               type="button"
               aria-label={open ? "Close menu" : "Open menu"}
