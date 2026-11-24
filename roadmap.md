@@ -2,10 +2,10 @@
 - [x] Apply the supplied GitHub profile URL.
 - [x] Apply the supplied LinkedIn profile URL.
 - [x] Apply the supplied Instagram profile URL.
-- [ ] Use the confirmed "Developer" role on each project detail page.
-- [ ] Add the provided personal portrait to the profile when available.
-- [ ] Add polished motion and an interview-ready interactive portfolio feature.
-- [ ] Add a green interactive command board near the end of the portfolio.
-- [ ] Create dedicated detail pages for each project with goals, technologies, role, and available links.
-- [ ] Link project cards to their detail pages and verify navigation.
-- [ ] Verify the portfolio, board, project navigation, and responsive motion, then commit the changes.
+- [x] Use the confirmed "Developer" role on each project detail page.
+- [x] Add the provided personal portrait to the profile when available.
+- [x] Add polished motion and an interview-ready interactive portfolio feature.
+- [x] Add a green interactive command board near the end of the portfolio.
+- [x] Create dedicated detail pages for each project with goals, technologies, role, and available links.
+- [x] Link project cards to their detail pages and verify navigation.
+- [x] Verify the portfolio, board, project navigation, and responsive motion, then commit the changes.

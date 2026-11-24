@@ -1,5 +1,5 @@
 import { Download, Github, Instagram, Linkedin, Mail, Code2, Send } from "lucide-react";
-import profileImg from "@/assets/profile.jpg";
+import profileImg from "@/assets/bhumik-profile.png.asset.json";
 import { isConfiguredLink, profile, links } from "@/data/portfolio";
 import { TerminalCard } from "./Terminal";
 
@@ -21,8 +21,8 @@ export function Hero() {
         <div className="opening-identity brut brut-hover rounded-4xl bg-card p-6 text-center sm:p-8">
           <div className="profile-photo-stage">
             <img
-              src={profileImg}
-              alt="Illustrated profile portrait of Bhumik Desai"
+              src={profileImg.url}
+              alt="Bhumik Desai standing outdoors"
               width={816}
               height={816}
               className="brut relative z-10 h-40 w-40 rounded-full object-cover sm:h-48 sm:w-48"
