@@ -5,6 +5,7 @@ import { CommandPalette } from "@/components/portfolio/CommandPalette";
 import { Hero } from "@/components/portfolio/Hero";
 import { Experience } from "@/components/portfolio/Experience";
 import { Projects } from "@/components/portfolio/Projects";
+import { DesignShowcase } from "@/components/portfolio/DesignShowcase";
 import { Skills } from "@/components/portfolio/Skills";
 import { Education } from "@/components/portfolio/Education";
 import { Achievements } from "@/components/portfolio/Achievements";
@@ -68,6 +69,7 @@ function Index() {
         <Hero />
         <Experience />
         <Projects />
+        <DesignShowcase />
         <Skills />
         <Education />
         <Achievements />

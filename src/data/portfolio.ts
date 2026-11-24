@@ -33,10 +33,21 @@ export const links = {
 
 export const isConfiguredLink = (url: string) => !url.includes("REPLACE_ME");
 
+export type DesignStudy = {
+  slug: string;
+  title: string;
+  description: string;
+  previewImage?: string;
+  figmaUrl?: string;
+};
+
+export const designStudies: DesignStudy[] = [];
+
 export const navItems = [
   { label: "HOME", href: "#home" },
   { label: "EXPERIENCE", href: "#experience" },
   { label: "PROJECTS", href: "#projects" },
+  ...(designStudies.length > 0 ? [{ label: "DESIGN", href: "#design" }] : []),
   { label: "SKILLS", href: "#skills" },
   { label: "EDUCATION", href: "#education" },
   { label: "CONTACT", href: "#contact" },
@@ -98,6 +109,7 @@ export const projects: {
   github: string;
   demo: string;
   accent: Accent;
+  previewImage?: string;
 }[] = [
   {
     slug: "shopflow",

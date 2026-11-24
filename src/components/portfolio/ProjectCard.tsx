@@ -11,6 +11,14 @@ type Project = (typeof projects)[number];
 export function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="brut brut-hover flex flex-col overflow-hidden rounded-3xl bg-card">
+      {project.previewImage ? (
+        <img
+          src={project.previewImage}
+          alt={`${project.name} project preview`}
+          loading="lazy"
+          className="aspect-[16/10] w-full border-b-4 border-border object-cover"
+        />
+      ) : null}
       <div className={cn("h-4 w-full", accentBg[project.accent])} />
       <div className="flex flex-1 flex-col p-6">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3">
