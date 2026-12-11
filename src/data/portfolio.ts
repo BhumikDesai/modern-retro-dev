@@ -276,40 +276,157 @@ export const achievements: { title: string; accent: Accent }[] = [
   },
 ];
 
-export const blogPosts: { title: string; excerpt: string; url: string; accent: Accent }[] = [
+export const blogPosts: {
+  title: string;
+  excerpt: string;
+  readingTime: number;
+  accent: Accent;
+  sections: { heading: string; paragraphs: string[] }[];
+}[] = [
   {
     title: "How I Built a Full Stack E-Commerce Application",
     excerpt:
       "Architecture, auth, cart state and payment integration lessons from building ShopFlow end to end.",
-    url: "REPLACE_ME_BLOG_URL",
+    readingTime: 3,
     accent: "lemon",
+    sections: [
+      {
+        heading: "Start with the complete journey",
+        paragraphs: [
+          "An online store is a chain of connected moments: discovering a product, adding it to a cart, signing in, placing an order and confirming payment. Planning that flow first makes it easier to decide what each screen and API needs to do.",
+          "For a project like ShopFlow, the catalog, cart, account, order and payment areas each have a clear responsibility. Keeping those boundaries understandable makes changes safer as the app grows.",
+        ],
+      },
+      {
+        heading: "Keep the cart predictable",
+        paragraphs: [
+          "A cart is shared state, not just a number beside an icon. Each item needs a product identifier, quantity and price, and updates should be reflected consistently wherever the cart appears. The server should verify prices and availability before an order is created.",
+        ],
+      },
+      {
+        heading: "Treat payment as a separate step",
+        paragraphs: [
+          "A payment provider should handle sensitive card details. The application can create an order, request a payment session and then confirm the result using a trusted server-side callback. A success screen alone is not proof that a payment succeeded.",
+          "The main lesson: make the happy path smooth, but design for cancelled payments, retries and unclear network results too.",
+        ],
+      },
+    ],
   },
   {
     title: "Understanding JWT Authentication",
     excerpt:
       "What tokens actually are, where to store them, and how to keep protected routes genuinely protected.",
-    url: "REPLACE_ME_BLOG_URL",
+    readingTime: 3,
     accent: "mint",
+    sections: [
+      {
+        heading: "What a token does",
+        paragraphs: [
+          "A JSON Web Token (JWT) is a compact, signed set of claims. An application can use it to identify a signed-in user and check facts such as when the token expires. A signature helps detect changes; it does not encrypt the token's contents.",
+          "That means private information and secrets should never be placed in a token payload. Anyone who receives a token can usually read its encoded claims.",
+        ],
+      },
+      {
+        heading: "Protect the whole request",
+        paragraphs: [
+          "A page hiding a button is not access control. The server must validate the token and check whether the signed-in person is allowed to perform the requested action every time protected data is requested.",
+          "Tokens should have a limited lifetime, be sent only over HTTPS and be handled carefully in logs, error messages and browser storage.",
+        ],
+      },
+      {
+        heading: "Choose storage deliberately",
+        paragraphs: [
+          "There is no storage choice without trade-offs. Secure, HTTP-only cookies reduce direct access from JavaScript but require attention to cross-site request protections. Browser storage is convenient, but a script injection could expose its contents.",
+          "The useful habit is to choose a strategy for the app's risks, keep token lifetimes short and never treat a decoded token as proof until its signature and claims have been verified.",
+        ],
+      },
+    ],
   },
   {
     title: "My Journey from Web Development to AI/ML",
     excerpt:
       "How shipping web apps made learning machine learning far more intuitive than starting from theory.",
-    url: "REPLACE_ME_BLOG_URL",
+    readingTime: 2,
     accent: "bubblegum",
+    sections: [
+      {
+        heading: "Build a strong base first",
+        paragraphs: [
+          "Web development and machine learning share a useful foundation: breaking a large problem into smaller pieces, working with data and checking whether the result behaves as expected. Building interfaces and APIs makes those ideas concrete.",
+        ],
+      },
+      {
+        heading: "Connect the model to a real need",
+        paragraphs: [
+          "A model is only one part of a useful product. Someone needs to provide input, the application needs to validate it, and the result needs to be presented in a way that helps a person decide what to do next.",
+          "Thinking about that full experience turns machine learning from an isolated experiment into a feature that can be tested and improved.",
+        ],
+      },
+      {
+        heading: "Learn by shipping small steps",
+        paragraphs: [
+          "A practical way to explore AI/ML is to start with a small question, prepare a clear dataset, build a baseline and measure its results. Then connect the experiment to a simple interface and learn from how it performs.",
+          "Keeping each step small makes it easier to understand both the engineering and the model, while leaving room to improve one part at a time.",
+        ],
+      },
+    ],
   },
   {
     title: "DSA Preparation as a CSE Student",
     excerpt:
       "A practical, non-overwhelming routine for building problem-solving strength alongside coursework.",
-    url: "REPLACE_ME_BLOG_URL",
+    readingTime: 2,
     accent: "sky",
+    sections: [
+      {
+        heading: "Practice one idea at a time",
+        paragraphs: [
+          "Data structures and algorithms become easier to retain when practice is focused. Pick one topic, review the core idea, then solve a few problems that use it in different ways instead of rushing through a long list.",
+        ],
+      },
+      {
+        heading: "Make the reasoning visible",
+        paragraphs: [
+          "Before coding, describe the input, expected output and a straightforward solution. Then look for repeated work or unnecessary memory use. Writing down the time and space complexity helps turn an accepted answer into an understood one.",
+          "If a problem is difficult, a small example or a diagram can reveal what changes at each step.",
+        ],
+      },
+      {
+        heading: "Review instead of restarting",
+        paragraphs: [
+          "Keep short notes on the key idea, the mistake that was easy to make and how to recognize a similar problem. Revisit those notes after a few days and try the problem again without looking at the solution.",
+          "A steady routine that fits around classes is more useful than an intense schedule that cannot last.",
+        ],
+      },
+    ],
   },
   {
     title: "Building and Deploying MERN Applications",
     excerpt:
       "From local dev to production on Vercel, Render and Railway — env vars, builds and gotchas.",
-    url: "REPLACE_ME_BLOG_URL",
+    readingTime: 3,
     accent: "grape",
+    sections: [
+      {
+        heading: "Keep each part understandable",
+        paragraphs: [
+          "A MERN app usually has a React interface, an Express and Node.js API, and a MongoDB database. Keeping the API responsible for validation and data access makes it easier to change the interface without weakening the rules around stored information.",
+        ],
+      },
+      {
+        heading: "Prepare configuration for production",
+        paragraphs: [
+          "Local settings and production settings are different. Database URLs, API origins and signing secrets belong in the host's environment settings, not in source files or public frontend code. Use separate values for local development and the deployed service.",
+          "Before launch, confirm the frontend points at the deployed API and that the API can reach its database from the hosting environment.",
+        ],
+      },
+      {
+        heading: "Deploy in small checks",
+        paragraphs: [
+          "Build and test the interface and API separately, then deploy them in an order that leaves a working endpoint for the frontend. A health check can confirm the API is alive, while logs help identify missing configuration or failed database connections.",
+          "After deployment, try the main user journey against the live services. A green deploy message is a starting point; a real request and response confirm the pieces are connected.",
+        ],
+      },
+    ],
   },
 ];
