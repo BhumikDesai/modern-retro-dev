@@ -1,5 +1,5 @@
 import { Download, Github, Instagram, Linkedin, Mail, Code2, Send } from "lucide-react";
-import profileImg from "@/assets/bhumik-profile.png.asset.json";
+import profileImg from "@/assets/Screenshot 2026-11-24 012410.png";
 import { isConfiguredLink, profile, links } from "@/data/portfolio";
 import { TerminalCard } from "./Terminal";
 
@@ -21,8 +21,8 @@ export function Hero() {
         <div className="opening-identity brut brut-hover rounded-4xl bg-card p-6 text-center sm:p-8">
           <div className="profile-photo-stage">
             <img
-              src={profileImg.url}
-              alt="Bhumik Desai standing outdoors"
+              src={profileImg}
+              alt="Bhumik Desai"
               width={816}
               height={816}
               className="brut relative z-10 h-40 w-40 rounded-full object-cover sm:h-48 sm:w-48"
@@ -58,10 +58,12 @@ export function Hero() {
 
           <div className="mt-6 grid gap-3">
             <a
-              href={links.resume}
+              href="/my resume.pdf"
+              download="Bhumik_Desai_Resume.pdf"
               className="brut brut-press flex items-center justify-center gap-2 rounded-full bg-mint px-5 py-3 text-sm font-extrabold uppercase"
             >
-              <Download size={18} strokeWidth={3} /> Download Resume
+              <Download size={18} strokeWidth={3} />
+              Download Resume
             </a>
             <a
               href="#contact"

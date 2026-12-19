@@ -1,37 +1,76 @@
+
 /**
- * Central content config — edit everything about the portfolio here.
- * Replace every "REPLACE_ME" placeholder with your real links.
+ * Bhumik Desai — Portfolio Content Configuration
+ * File: src/data/portfolio.ts
+ *
+ * Keep all portfolio content here.
+ * Replace placeholder links before publishing.
  */
+
+// ==========================================
+// PROFILE
+// ==========================================
 
 export const profile = {
   name: "Bhumik Desai",
-  role: "Computer Science & Engineering Student | AI/ML | Full Stack Developer",
-  handle: "FULL_STACK_DEVELOPER()",
+
+  role: "Full Stack Developer | AI/ML | Software Engineer",
+
+  handle: "BUILDING_REAL_WORLD_SOLUTIONS()",
+
   college: "Veer Surendra Sai University of Technology (VSSUT), Burla",
+
   branch: "Computer Science & Engineering — AI/ML",
-  status: "3RD YEAR BTECH STUDENT",
+
+  status: "3RD YEAR B.TECH STUDENT",
+
   location: "ODISHA, INDIA",
-  mission: "Code. Build. Learn.",
-  tagline: "Building. Learning. Shipping.",
-  secondaryTagline: "Full Stack Developer | AI/ML Enthusiast | Problem Solver",
+
+  mission: "Think. Build. Automate.",
+
+  tagline: "Developer. Problem Solver. Builder.",
+
+  secondaryTagline:
+    "Full Stack Development | AI/ML | Low-Code Automation",
+
   availability:
-    "Open to Software Development, Full Stack, AI/ML and Internship Opportunities",
+    "Open to Software Development, Full Stack, AI/ML and SDE Internship Opportunities",
+
   intro:
-    "I’m Bhumik, a Computer Science and Engineering student at VSSUT specializing in AI/ML. I build full-stack applications, explore machine learning, and enjoy solving real-world problems through technology.",
+    "Hey, I'm Bhumik Desai — a Computer Science and Engineering student specializing in AI/ML at VSSUT, Burla. I enjoy building practical software products, developing full-stack applications and turning ideas into working solutions.",
+
   introSecondary:
-    "I have experience working with modern web technologies and backend systems, and I’m continuously improving my DSA, software engineering and AI/ML skills.",
+    "From building AI-powered applications like PrepAI Studio to developing MERN applications and automating business workflows using Zoho Creator and Deluge, I love exploring technology that solves real-world problems.",
 };
+
+// ==========================================
+// SOCIAL LINKS
+// ==========================================
 
 export const links = {
-  email: "REPLACE_ME@example.com",
+  email: "REPLACE_ME_EMAIL",
+
   github: "https://github.com/BhumikDesai",
-  linkedin: "https://www.linkedin.com/in/bhumik-desai-48096b311/",
+
+  linkedin:
+    "https://www.linkedin.com/in/bhumik-desai-48096b311/",
+
   leetcode: "REPLACE_ME_LEETCODE_URL",
-  instagram: "https://www.instagram.com/bhumik__desai1508/?hl=en",
-  resume: "REPLACE_ME_RESUME_PDF_URL",
+
+  instagram:
+    "https://www.instagram.com/bhumik__desai1508/",
+
+  resume: "/resume.pdf",
 };
 
-export const isConfiguredLink = (url: string) => !url.includes("REPLACE_ME");
+export const isConfiguredLink = (url: string) =>
+  Boolean(url) &&
+  !url.includes("REPLACE_ME") &&
+  url.trim().length > 0;
+
+// ==========================================
+// DESIGN STUDIES
+// ==========================================
 
 export type DesignStudy = {
   slug: string;
@@ -43,23 +82,60 @@ export type DesignStudy = {
 
 export const designStudies: DesignStudy[] = [];
 
+// ==========================================
+// NAVIGATION
+// ==========================================
+
 export const navItems = [
   { label: "HOME", href: "#home" },
   { label: "EXPERIENCE", href: "#experience" },
   { label: "PROJECTS", href: "#projects" },
-  ...(designStudies.length > 0 ? [{ label: "DESIGN", href: "#design" }] : []),
+
+  ...(designStudies.length > 0
+    ? [{ label: "DESIGN", href: "#design" }]
+    : []),
+
   { label: "SKILLS", href: "#skills" },
   { label: "EDUCATION", href: "#education" },
+  { label: "ACHIEVEMENTS", href: "#achievements" },
   { label: "CONTACT", href: "#contact" },
 ];
 
+// ==========================================
+// DEVELOPER TERMINAL
+// ==========================================
+
 export const terminalLines = [
-  { cmd: "whoami", out: "Bhumik Desai" },
-  { cmd: "focus", out: "Full Stack Development + AI/ML" },
-  { cmd: "status", out: "Building cool things..." },
+  {
+    cmd: "whoami",
+    out: "Bhumik Desai | Full Stack Developer",
+  },
+  {
+    cmd: "education",
+    out: "CSE AI/ML @ VSSUT Burla",
+  },
+ 
+  {
+    cmd: "goal",
+    out: "Building software that solves real problems",
+  },
 ];
 
-export type Accent = "grape" | "lemon" | "bubblegum" | "mint" | "tangerine" | "sky";
+// ==========================================
+// ACCENT COLORS
+// ==========================================
+
+export type Accent =
+  | "grape"
+  | "lemon"
+  | "bubblegum"
+  | "mint"
+  | "tangerine"
+  | "sky";
+
+// ==========================================
+// PROFESSIONAL EXPERIENCE
+// ==========================================
 
 export const experience: {
   role: string;
@@ -68,35 +144,101 @@ export const experience: {
   skills: string[];
   description: string;
   accent: Accent;
+  image?: string;
+  certificate?: string;
 }[] = [
   {
-    role: "Web Development Intern",
-    org: "Internselite",
-    duration: "Internship",
-    skills: ["HTML5", "CSS3", "JavaScript", "React.js", "Responsive Design"],
-    description:
-      "Worked on web development projects and gained practical experience building responsive interfaces and working with modern web technologies.",
-    accent: "mint",
-  },
+  role: "Winter Intern",
+  org: "Zoho Corporation",
+  duration: "Dec 2026 – Present",
+  skills: [
+    "Zoho Creator",
+    "Deluge",
+    "Workflow Automation",
+    "Business Logic",
+    "Application Development",
+  ],
+  description:
+    "Building low-code business applications using Zoho Creator. Designing forms, reports, dashboards and automated workflows while implementing business logic and translating requirements into working solutions.",
+  accent: "mint",
+  image: "Screenshot 2026-12-20 030544.png",
+  certificate: "/certificates/zoho-certificate.pdf",
+},
+
+{
+  role: "Web Development Intern",
+  org: "InternsElite",
+  duration: "Dec 2025 – Feb 2026",
+  skills: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT Authentication",
+    "Payment Integration",
+  ],
+  description:
+    "Built a full-stack e-commerce application using React, Node.js, Express and MongoDB. Implemented authentication, authorization and payment gateway integration.",
+  accent: "grape",
+  image: "Screenshot 2026-12-20 031117.png",
+  certificate: "/certificates/internselite-certificate.pdf",
+},
+
   {
-    role: "Project Incharge",
-    org: "Idea Innovation Club, VSSUT",
-    duration: "College Activity",
-    skills: ["Project Management", "Prototyping", "Team Leadership"],
-    description:
-      "Led project initiatives inside the innovation club, coordinating teams from idea validation to working prototypes.",
-    accent: "lemon",
-  },
+  role: "Intern",
+  org: "SAIL Rourkela",
+  duration: "JUNE-JULY",
+  skills: [
+    "Machine Learning",
+    "Project Management",
+    "Team Coordination",
+    "Leadership",
+    "Problem Solving",
+  ],
+  description:
+    "Gained exposure to Machine Learning concepts and practical applications while developing project management, team coordination and leadership skills. Learned how technology-driven solutions can address real-world industrial challenges.",
+  accent: "lemon",
+  image: "Screenshot 2026-12-20 031805.png",
+  certificate: "/certificates/sail-certificate.pdf",
+},
   {
-    role: "Graphic Designing",
-    org: "Entrepreneurship Club, VSSUT",
-    duration: "College Activity",
-    skills: ["Graphic Design", "Branding", "Event Creatives"],
-    description:
-      "Designed creatives, posters and branding assets for club events and entrepreneurship campaigns.",
-    accent: "bubblegum",
-  },
+  role: "Graphic Designer",
+  org: "Entrepreneurship Club, VSSUT",
+  duration: "Club Activity",
+  skills: [
+    "Graphic Design",
+    "Figma",
+    "Photoshop",
+    "Event Creatives",
+    "Visual Branding",
+  ],
+  description:
+    "Designed posters, event creatives and branding materials for entrepreneurship initiatives and college events. Developed creative design, visual communication and teamwork skills.",
+  accent: "bubblegum",
+  image: "Screenshot 2026-12-20 032503.png",
+},
+
+{
+  role: "Web Developer & ML Contributor",
+  org: "Enigma Club, VSSUT",
+  duration: "Technical Club",
+  skills: [
+    "Web Development",
+    "Frontend Development",
+    "Machine Learning",
+    "Team Collaboration",
+    "Problem Solving",
+  ],
+  description:
+    "Explored web development and machine learning through technical club activities and collaborative projects. Strengthened development skills, technical knowledge and teamwork while contributing to technology-driven initiatives.",
+  accent: "sky",
+  image: "Screenshot 2026-12-20 032613.png",
+},
 ];
+
+// ==========================================
+// PROJECTS
+// ==========================================
 
 export const projects: {
   slug: string;
@@ -111,136 +253,339 @@ export const projects: {
   accent: Accent;
   previewImage?: string;
 }[] = [
+
+  // 1. PREPAI STUDIO
   {
-    slug: "shopflow",
-    name: "ShopFlow",
-    category: "E-Commerce Platform",
-    goal: "Deliver a complete online shopping flow, from account access and catalog browsing to orders and online payments.",
-    role: "Developer",
-    tech: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Razorpay", "Tailwind CSS"],
+    slug: "prepai-studio",
+
+    name: "PrepAI Studio",
+
+    category: "AI-Powered Career Preparation Platform",
+
+    goal:
+      "Help students prepare for placements through AI-powered resume analysis and career preparation tools.",
+
+    role: "Full Stack Developer",
+
+    tech: [
+      "React.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Gemini AI",
+      "Cloudinary",
+      "JWT",
+      "Tailwind CSS",
+    ],
+
     description:
-      "Full-stack e-commerce platform with authentication, product management, cart, orders and online payment integration.",
-    github: "REPLACE_ME_PROJECT_GITHUB_URL",
-    demo: "REPLACE_ME_PROJECT_LIVE_URL",
+      "Developing an AI-powered career preparation platform featuring resume uploads, resume parsing, ATS scoring and AI-generated resume feedback. Built backend services using TypeScript, Node.js, MongoDB and Gemini AI, with Cloudinary for resume storage. The platform also includes interfaces for AI assistance, aptitude practice, CGPA tools and job discovery.",
+
+    github: "https://github.com/BhumikDesai/prepai-studio",
+
+    demo: "REPLACE_ME_PREPAI_LIVE_URL",
+    previewImage: "Screenshot 2026-03-25 124941.png",
+
     accent: "grape",
   },
+
+  // 2. SHOPFLOW
   {
-    slug: "petiole",
-    name: "Petiole",
-    category: "Alumni Mentorship Platform",
-    goal: "Connect students with alumni for mentorship, career guidance and professional networking.",
-    role: "Developer",
-    tech: ["React", "Node.js", "MongoDB", "Express.js"],
+    slug: "shopflow",
+
+    name: "ShopFlow",
+
+    category: "Full Stack E-Commerce Platform",
+
+    goal:
+      "Build an online shopping experience covering authentication, product discovery, cart management and checkout.",
+
+    role: "Full Stack Developer",
+
+    tech: [
+      "React.js",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Razorpay",
+      "Tailwind CSS",
+    ],
+
     description:
-      "An alumni mentorship platform designed to connect students with alumni for guidance, networking and career opportunities.",
-    github: "REPLACE_ME_PROJECT_GITHUB_URL",
-    demo: "REPLACE_ME_PROJECT_LIVE_URL",
-    accent: "sky",
-  },
-  {
-    slug: "smart-ambulance-routing",
-    name: "Smart Ambulance Routing System",
-    category: "Emergency Tech",
-    goal: "Find efficient routes that can help reduce emergency response time.",
-    role: "Developer",
-    tech: ["React", "Node.js", "Maps API", "Routing"],
-    description:
-      "A smart routing solution designed to identify efficient ambulance routes and reduce emergency response time.",
-    github: "REPLACE_ME_PROJECT_GITHUB_URL",
-    demo: "REPLACE_ME_PROJECT_LIVE_URL",
-    accent: "bubblegum",
-  },
-  {
-    slug: "smart-bin-iot",
-    name: "Smart Bin IoT",
-    category: "IoT / Cloud",
-    goal: "Monitor waste-bin capacity and help improve collection efficiency.",
-    role: "Developer",
-    tech: ["IoT", "AWS IoT Core", "Python", "Sensors"],
-    description:
-      "An IoT-based smart waste management system for monitoring waste-bin capacity and improving collection efficiency.",
-    github: "REPLACE_ME_PROJECT_GITHUB_URL",
-    demo: "REPLACE_ME_PROJECT_LIVE_URL",
+      "Developed a MERN stack e-commerce application with user authentication, product management, shopping cart, order handling and payment integration. Implemented REST APIs, backend services and database operations, with frontend and backend deployment experience.",
+
+    github: "https://github.com/BhumikDesai/bhumiks-shopflow-ecommerce",
+
+    demo: "https://bhumiks-shopflow-ecommerce-12.onrender.com/login",
+
     accent: "mint",
+     previewImage: "Screenshot 2026-12-20 013932.png",
   },
+
+  // 3. PETIOLE
+  
+
+  // 4. ZOHO EVENT MANAGEMENT
   {
-    slug: "smart-schedule-management",
-    name: "Smart Schedule Management System",
-    category: "Productivity Web App",
-    goal: "Make academic and personal schedules easier to organize in one place.",
-    role: "Developer",
-    tech: ["React", "Node.js", "MongoDB"],
-    description:
-      "A scheduling platform designed to organize academic and personal schedules efficiently.",
-    github: "REPLACE_ME_PROJECT_GITHUB_URL",
-    demo: "REPLACE_ME_PROJECT_LIVE_URL",
-    accent: "tangerine",
-  },
+  slug: "service-booking-management-system",
+
+  name: "Service Booking Management System",
+
+  category: "Low-Code Application & Workflow Automation",
+
+  goal:
+    "Streamline local service bookings, mechanic assignments, customer management, and payment tracking through a centralized platform.",
+
+  role: "Zoho Creator Developer",
+
+  tech: [
+    "Zoho Creator",
+    "Deluge",
+    "Workflow Automation",
+    "Form Design",
+    "Business Logic",
+    "Dashboard & Reports",
+  ],
+
+  description:
+    "Developed a Service Booking Management System using Zoho Creator to manage customer profiles, mechanic registrations, service requests, mechanic assignments, and payment records. Implemented structured booking workflows, visiting fee management, 10% platform commission tracking, and an administrative dashboard to simplify service operations and improve booking management.",
+
+  github: "https://github.com/BhumikDesai/service-booking-system",
+
+  demo: "",
+
+  accent: "bubblegum",
+  previewImage: "Screenshot 2026-12-20 012340.png",
+},
+
+  // 5. SMART BIN
   {
-    slug: "sustainability-team-eternum",
-    name: "Sustainability Project — Team Eternum",
-    category: "Sustainability / Hackathon",
-    goal: "Use technology to address practical environmental challenges.",
-    role: "Developer",
-    tech: ["Web Development", "IoT", "Data"],
-    description:
-      "A sustainability-focused project developed to address real-world environmental challenges using technology.",
-    github: "REPLACE_ME_PROJECT_GITHUB_URL",
-    demo: "REPLACE_ME_PROJECT_LIVE_URL",
-    accent: "lemon",
-  },
+  slug: "eady-food-app",
+
+  name: "Eady – Food Ordering App UI/UX Design",
+
+  category: "UI/UX Design & Food Tech",
+
+  goal:
+    "Design an intuitive and visually appealing food ordering app that provides users with a smooth food discovery and ordering experience.",
+
+  role: "UI/UX Designer",
+
+  tech: [
+    "Figma",
+    "UI/UX Design",
+    "Wireframing",
+    "Prototyping",
+    "Mobile App Design",
+    "User-Centered Design",
+  ],
+
+  description:
+    "Designed the UI/UX for Eady, a food ordering application focused on delivering a seamless and engaging user experience. Created visually appealing interfaces for food discovery, menu browsing, and ordering, with intuitive navigation and modern layouts to make the overall ordering journey simple and user-friendly.",
+
+  github: "",
+
+  demo: "https://www.figma.com/proto/IOi9W2JzilblKNKLqX4iz1/eady?node-id=0-1&t=1dSxctLPzSe89Oa5-1",
+
+  accent: "lemon",
+  previewImage: "Screenshot 2026-12-20 024743.png",
+},
+
+{
+  slug: "nike-airmax-ui",
+
+  name: "Nike Air Max – E-Commerce UI/UX Design",
+
+  category: "UI/UX Design & E-Commerce",
+
+  goal:
+    "Design a modern and visually engaging sneaker shopping interface that showcases Nike Air Max products and delivers a premium online shopping experience.",
+
+  role: "UI/UX Designer & Frontend Developer",
+
+  tech: [
+    "Figma",
+    "UI/UX Design",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Responsive Web Design",
+    "Product Showcase Design",
+  ],
+
+  description:
+    "Designed a sleek and modern Nike Air Max sneaker shopping interface featuring a premium dark theme, bold typography, product-focused visuals, and minimalist navigation. Focused on creating an engaging landing page with product highlights, pricing, promotional content, and an intuitive Add to Cart experience to deliver a stylish and user-friendly e-commerce interface.",
+
+  github: "",
+
+  demo: "https://www.figma.com/proto/0wrlIwcKg4VtNwH8vdEdaX/Untitled?t=JA3nIoSVNFosW3sX-1",
+
+  accent: "lemon",
+  previewImage: "Screenshot 2026-12-20 023517.png",
+},
+  // 6. TEAM ETERNUM
+  {
+  slug: "team-eternum",
+
+  name: "EcoTrack – Personal Climate Credit System",
+
+  category: "Sustainability & Climate Innovation",
+
+  goal:
+    "Encourage sustainable habits by rewarding eco-friendly actions with Climate Credits and promoting measurable environmental impact.",
+
+  role: "Project Contributor & Developer",
+
+  tech: [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "ShadCN UI",
+    "OpenStreetMap",
+    "Nominatim API",
+    "OSRM",
+    "QR Code Integration",
+    "Browser GPS & Camera APIs",
+  ],
+
+  description:
+    "Collaborated with Team Eternum to build EcoTrack, a reward-based sustainability platform developed for HackNITR. The platform converts eco-friendly activities such as walking, public transport usage, tree plantation, and plastic bottle recycling into Climate Credits. Features include a sustainability dashboard, estimated CO₂ reduction tracking, activity history, streaks, road-distance calculations, staged tree plantation verification, and recycling verification using vendor machine codes. The project aims to encourage long-term sustainable behavior through positive reinforcement and gamification.",
+
+  github: "https://github.com/madhusailesh/Team_Eternum",
+
+  demo: "https://team-codesprinters.vercel.app/",
+
+  accent: "tangerine",
+  previewImage: "Screenshot 2026-12-20 014830.png",
+},
 ];
 
-export const skills: { title: string; accent: Accent; items: string[] }[] = [
+// ==========================================
+// TECHNICAL SKILLS
+// ==========================================
+
+export const skills: {
+  title: string;
+  accent: Accent;
+  items: string[];
+}[] = [
+
   {
-    title: "Languages",
+    title: "Programming Languages",
+
     accent: "bubblegum",
-    items: ["C", "C++", "Python", "JavaScript"],
+
+    items: [
+      "C",
+      "C++",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+    ],
   },
+
   {
-    title: "Frontend",
+    title: "Frontend Development",
+
     accent: "sky",
+
     items: [
       "HTML5",
       "CSS3",
-      "JavaScript",
       "React.js",
       "Tailwind CSS",
       "Vite",
       "React Leaflet",
     ],
   },
+
   {
-    title: "Backend",
+    title: "Backend Development",
+
     accent: "mint",
-    items: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"],
-  },
-  {
-    title: "Databases",
-    accent: "lemon",
-    items: ["MongoDB", "MongoDB Atlas", "PostgreSQL", "SQL"],
-  },
-  {
-    title: "Core CS",
-    accent: "tangerine",
+
     items: [
-      "Data Structures & Algorithms",
-      "OOP",
-      "Operating Systems",
-      "Computer Networks",
-      "DBMS",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT Authentication",
+      "Multer",
+      "Cloudinary",
     ],
   },
+
+  {
+    title: "Databases",
+
+    accent: "lemon",
+
+    items: [
+      "MongoDB",
+      "MongoDB Atlas",
+      "PostgreSQL",
+      "SQL",
+    ],
+  },
+
+  {
+    title: "AI & Machine Learning",
+
+    accent: "grape",
+
+    items: [
+      "Gemini API",
+      "NumPy",
+      "Pandas",
+      "Data Preprocessing",
+      "Machine Learning",
+      "Resume Parsing",
+      "AI Integration",
+    ],
+  },
+
+  {
+    title: "Low-Code & Automation",
+
+    accent: "tangerine",
+
+    items: [
+      "Zoho Creator",
+      "Deluge",
+      "Workflow Automation",
+      "Form Automation",
+      "Business Process Automation",
+    ],
+  },
+
+  {
+    title: "Core Computer Science",
+
+    accent: "bubblegum",
+
+    items: [
+      "Data Structures & Algorithms",
+      "Object Oriented Programming",
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+    ],
+  },
+
   {
     title: "Tools & Cloud",
-    accent: "grape",
+
+    accent: "sky",
+
     items: [
       "Git",
       "GitHub",
       "Postman",
+      "VS Code",
       "AWS",
       "Google Cloud",
-      "VS Code",
       "Vercel",
       "Render",
       "Railway",
@@ -248,183 +593,196 @@ export const skills: { title: string; accent: Accent; items: string[] }[] = [
   },
 ];
 
+// ==========================================
+// EDUCATION
+// ==========================================
+
 export const education = {
-  institution: "Veer Surendra Sai University of Technology (VSSUT), Burla",
-  degree: "B.Tech in Computer Science & Engineering (AI/ML)",
+  institution:
+    "Veer Surendra Sai University of Technology (VSSUT), Burla",
+
+  degree:
+    "B.Tech in Computer Science & Engineering (AI/ML)",
+
   status: "3rd Year",
+
   location: "Burla, Odisha, India",
+
   coursework: [
     "Data Structures & Algorithms",
     "Object Oriented Programming",
     "Operating Systems",
     "Computer Networks",
     "Database Management Systems",
-    "Machine Learning",
     "Artificial Intelligence",
+    "Machine Learning",
   ],
 };
 
-export const achievements: { title: string; accent: Accent }[] = [
-  { title: "Participated in hackathons and startup competitions", accent: "lemon" },
-  { title: 'Worked on alumni mentorship platform "Petiole"', accent: "mint" },
-  { title: "Worked on sustainability-focused projects", accent: "sky" },
-  { title: "Experience with full-stack development", accent: "bubblegum" },
-  { title: "Web development internship experience", accent: "grape" },
+// ==========================================
+// ACHIEVEMENTS
+// ==========================================
+
+
+export const achievements: {
+  title: string;
+  accent: Accent;
+}[] = [
   {
-    title: "Active involvement in college innovation/entrepreneurship activities",
+    title:
+      "Registered Industrial Design — Smart Bin (Set), Design No. 491097-001, Patent Office, Government of India. Co-registrant in a team of 7.",
+    accent: "lemon",
+  },
+  {
+    title:
+      "Google Cloud Arcade Champion (2026) — Earned 95 points.",
+    accent: "sky",
+  },
+  {
+    title:
+      "1st Prize — Startup Idea Competition, FTBI, NIT Rourkela.",
+    accent: "mint",
+  },
+  {
+    title:
+      "Selected for HackNITR, NIT Rourkela — Among the top 10 teams from VSSUT.",
+    accent: "grape",
+  },
+  {
+    title:
+      "Machine Learning Workshop Certificate — Techfest, IIT Bombay (December 2025).",
+    accent: "bubblegum",
+  },
+  {
+    title:
+      "Data Science and Python Bootcamp Certification — CodeWithHarry (2026).",
     accent: "tangerine",
   },
+  {
+    title:
+      "Solved 80+ problems on LeetCode.",
+    accent: "sky",
+  },
 ];
+
+
+// ==========================================
+// BLOG POSTS
+// Keep this export because existing blog
+// components may depend on its structure.
+// ==========================================
 
 export const blogPosts: {
   title: string;
   excerpt: string;
   readingTime: number;
   accent: Accent;
-  sections: { heading: string; paragraphs: string[] }[];
+  sections: {
+    heading: string;
+    paragraphs: string[];
+  }[];
 }[] = [
+
   {
-    title: "How I Built a Full Stack E-Commerce Application",
+    title: "Building PrepAI Studio",
+
     excerpt:
-      "Architecture, auth, cart state and payment integration lessons from building ShopFlow end to end.",
+      "My experience building an AI-powered resume analysis and career preparation platform.",
+
     readingTime: 3,
-    accent: "lemon",
-    sections: [
-      {
-        heading: "Start with the complete journey",
-        paragraphs: [
-          "An online store is a chain of connected moments: discovering a product, adding it to a cart, signing in, placing an order and confirming payment. Planning that flow first makes it easier to decide what each screen and API needs to do.",
-          "For a project like ShopFlow, the catalog, cart, account, order and payment areas each have a clear responsibility. Keeping those boundaries understandable makes changes safer as the app grows.",
-        ],
-      },
-      {
-        heading: "Keep the cart predictable",
-        paragraphs: [
-          "A cart is shared state, not just a number beside an icon. Each item needs a product identifier, quantity and price, and updates should be reflected consistently wherever the cart appears. The server should verify prices and availability before an order is created.",
-        ],
-      },
-      {
-        heading: "Treat payment as a separate step",
-        paragraphs: [
-          "A payment provider should handle sensitive card details. The application can create an order, request a payment session and then confirm the result using a trusted server-side callback. A success screen alone is not proof that a payment succeeded.",
-          "The main lesson: make the happy path smooth, but design for cancelled payments, retries and unclear network results too.",
-        ],
-      },
-    ],
-  },
-  {
-    title: "Understanding JWT Authentication",
-    excerpt:
-      "What tokens actually are, where to store them, and how to keep protected routes genuinely protected.",
-    readingTime: 3,
-    accent: "mint",
-    sections: [
-      {
-        heading: "What a token does",
-        paragraphs: [
-          "A JSON Web Token (JWT) is a compact, signed set of claims. An application can use it to identify a signed-in user and check facts such as when the token expires. A signature helps detect changes; it does not encrypt the token's contents.",
-          "That means private information and secrets should never be placed in a token payload. Anyone who receives a token can usually read its encoded claims.",
-        ],
-      },
-      {
-        heading: "Protect the whole request",
-        paragraphs: [
-          "A page hiding a button is not access control. The server must validate the token and check whether the signed-in person is allowed to perform the requested action every time protected data is requested.",
-          "Tokens should have a limited lifetime, be sent only over HTTPS and be handled carefully in logs, error messages and browser storage.",
-        ],
-      },
-      {
-        heading: "Choose storage deliberately",
-        paragraphs: [
-          "There is no storage choice without trade-offs. Secure, HTTP-only cookies reduce direct access from JavaScript but require attention to cross-site request protections. Browser storage is convenient, but a script injection could expose its contents.",
-          "The useful habit is to choose a strategy for the app's risks, keep token lifetimes short and never treat a decoded token as proof until its signature and claims have been verified.",
-        ],
-      },
-    ],
-  },
-  {
-    title: "My Journey from Web Development to AI/ML",
-    excerpt:
-      "How shipping web apps made learning machine learning far more intuitive than starting from theory.",
-    readingTime: 2,
-    accent: "bubblegum",
-    sections: [
-      {
-        heading: "Build a strong base first",
-        paragraphs: [
-          "Web development and machine learning share a useful foundation: breaking a large problem into smaller pieces, working with data and checking whether the result behaves as expected. Building interfaces and APIs makes those ideas concrete.",
-        ],
-      },
-      {
-        heading: "Connect the model to a real need",
-        paragraphs: [
-          "A model is only one part of a useful product. Someone needs to provide input, the application needs to validate it, and the result needs to be presented in a way that helps a person decide what to do next.",
-          "Thinking about that full experience turns machine learning from an isolated experiment into a feature that can be tested and improved.",
-        ],
-      },
-      {
-        heading: "Learn by shipping small steps",
-        paragraphs: [
-          "A practical way to explore AI/ML is to start with a small question, prepare a clear dataset, build a baseline and measure its results. Then connect the experiment to a simple interface and learn from how it performs.",
-          "Keeping each step small makes it easier to understand both the engineering and the model, while leaving room to improve one part at a time.",
-        ],
-      },
-    ],
-  },
-  {
-    title: "DSA Preparation as a CSE Student",
-    excerpt:
-      "A practical, non-overwhelming routine for building problem-solving strength alongside coursework.",
-    readingTime: 2,
-    accent: "sky",
-    sections: [
-      {
-        heading: "Practice one idea at a time",
-        paragraphs: [
-          "Data structures and algorithms become easier to retain when practice is focused. Pick one topic, review the core idea, then solve a few problems that use it in different ways instead of rushing through a long list.",
-        ],
-      },
-      {
-        heading: "Make the reasoning visible",
-        paragraphs: [
-          "Before coding, describe the input, expected output and a straightforward solution. Then look for repeated work or unnecessary memory use. Writing down the time and space complexity helps turn an accepted answer into an understood one.",
-          "If a problem is difficult, a small example or a diagram can reveal what changes at each step.",
-        ],
-      },
-      {
-        heading: "Review instead of restarting",
-        paragraphs: [
-          "Keep short notes on the key idea, the mistake that was easy to make and how to recognize a similar problem. Revisit those notes after a few days and try the problem again without looking at the solution.",
-          "A steady routine that fits around classes is more useful than an intense schedule that cannot last.",
-        ],
-      },
-    ],
-  },
-  {
-    title: "Building and Deploying MERN Applications",
-    excerpt:
-      "From local dev to production on Vercel, Render and Railway — env vars, builds and gotchas.",
-    readingTime: 3,
+
     accent: "grape",
+
     sections: [
       {
-        heading: "Keep each part understandable",
+        heading: "The idea",
+
         paragraphs: [
-          "A MERN app usually has a React interface, an Express and Node.js API, and a MongoDB database. Keeping the API responsible for validation and data access makes it easier to change the interface without weakening the rules around stored information.",
+          "PrepAI Studio is designed to help students improve their placement preparation through AI-powered resume analysis and career tools.",
+          "The goal is to combine practical software engineering with generative AI to create a useful student-focused platform.",
         ],
       },
+
       {
-        heading: "Prepare configuration for production",
+        heading: "Building the backend",
+
         paragraphs: [
-          "Local settings and production settings are different. Database URLs, API origins and signing secrets belong in the host's environment settings, not in source files or public frontend code. Use separate values for local development and the deployed service.",
-          "Before launch, confirm the frontend points at the deployed API and that the API can reach its database from the hosting environment.",
+          "The backend uses TypeScript, Node.js, Express and MongoDB. Resume uploads and storage are handled using Multer and Cloudinary.",
+          "Gemini AI services are used to generate resume analysis and feedback.",
         ],
       },
+
       {
-        heading: "Deploy in small checks",
+        heading: "What I learned",
+
         paragraphs: [
-          "Build and test the interface and API separately, then deploy them in an order that leaves a working endpoint for the frontend. A health check can confirm the API is alive, while logs help identify missing configuration or failed database connections.",
-          "After deployment, try the main user journey against the live services. A green deploy message is a starting point; a real request and response confirm the pieces are connected.",
+          "Building PrepAI helped me understand how to connect AI services with a full-stack application, structure backend services and handle uploaded documents.",
+        ],
+      },
+    ],
+  },
+
+  {
+    title: "Building Full Stack Applications",
+
+    excerpt:
+      "Lessons from developing frontend interfaces, backend APIs and database-driven applications.",
+
+    readingTime: 3,
+
+    accent: "mint",
+
+    sections: [
+      {
+        heading: "Frontend and backend",
+
+        paragraphs: [
+          "A full-stack application requires more than a good interface. The frontend, backend and database must work together to deliver a consistent user experience.",
+        ],
+      },
+
+      {
+        heading: "API development",
+
+        paragraphs: [
+          "Working with Node.js and Express helped me understand API design, request handling, authentication and database operations.",
+        ],
+      },
+
+      {
+        heading: "Deployment",
+
+        paragraphs: [
+          "Deploying applications using platforms such as Vercel, Render and Railway helped me understand production configuration and environment variables.",
+        ],
+      },
+    ],
+  },
+
+  {
+    title: "Exploring Low-Code Development with Zoho",
+
+    excerpt:
+      "Learning how application logic and workflow automation can simplify business processes.",
+
+    readingTime: 2,
+
+    accent: "sky",
+
+    sections: [
+      {
+        heading: "Working with Zoho Creator",
+
+        paragraphs: [
+          "Zoho Creator provides a low-code environment for building applications using forms, reports and workflows.",
+        ],
+      },
+
+      {
+        heading: "Deluge and automation",
+
+        paragraphs: [
+          "Working with Deluge helps implement application logic, automate workflows and manage records based on business requirements.",
         ],
       },
     ],

@@ -434,7 +434,7 @@ Heading:
 "Let's Build Something."
 
 Text:
-"Have an idea, internship opportunity, project or just want to connect? Feel free to reach out."
+""
 
 Add a contact form:
 
