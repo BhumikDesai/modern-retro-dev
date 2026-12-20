@@ -1,589 +1,174 @@
-# Bhumik's Pixel Palette
+ 
+# 🚀 Bhumik Desai — Developer Portfolio
 
-i want to make same ype design what i have shared in react Build me a modern, highly polished developer portfolio website inspired by the uploaded reference screenshots.
+A modern, interactive developer portfolio showcasing my projects, technical skills, achievements, and journey as a Computer Science & AI/ML student passionate about building impactful software solutions.
 
-IMPORTANT:
-- Use the uploaded screenshots ONLY as visual/design inspiration.
-- Do NOT copy the person's name, photo, projects, text, or personal information from the screenshots.
-- Create the portfolio for ME using the information I provide below.
-- The website should look like a professional software developer portfolio while keeping the same playful, colorful, bold visual style.
-- Make everything responsive for desktop, tablet, and mobile.
-- Use React + Tailwind CSS.
-- Keep the code clean, modular, and easy for me to edit later.
+🌐 **Live Portfolio:** [Visit My Portfolio](https://modern-retro-dev2.vercel.app)
 
-====================================================
-DESIGN STYLE
-====================================================
+💼 **LinkedIn:** [Bhumik Desai](https://www.linkedin.com/in/bhumik-desai-48096b311/)
 
-Create a distinctive "retro-modern developer portfolio" aesthetic.
+💻 **GitHub:** [BhumikDesai](https://github.com/BhumikDesai)
 
-Main visual characteristics:
-- Bright light-blue page background
-- Purple navigation bar
-- Yellow, pink, green and white content sections
-- Thick black borders
-- Large black offset/drop shadows
-- Rounded cards with thick borders
-- Bold typography
-- Slight playful/Gen-Z aesthetic
-- Retro computer / terminal elements
-- High contrast
-- Clean spacing
-- Smooth hover animations
+---
 
-The website should feel like:
-"Creative developer + serious software engineer"
+## ✨ About Me
 
-Do NOT make it look like a generic corporate portfolio.
+Hi! I'm **Bhumik Desai**, a Computer Science and Artificial Intelligence & Machine Learning undergraduate at Veer Surendra Sai University of Technology (VSSUT), Burla.
 
-Use:
-- Thick 3px–5px black borders
-- Large rounded corners
-- Offset black shadows
-- Pill-shaped buttons
-- White cards
-- Colorful section headers
-- Subtle hover animations
-- Smooth scrolling
-- Micro-interactions
+I'm passionate about:
+- Full-Stack Web Development
+- Artificial Intelligence & Machine Learning
+- Data Structures and Algorithms
+- Building real-world software solutions
+- Exploring new technologies and innovative ideas
 
-====================================================
-MY PERSONAL INFORMATION
-====================================================
+I enjoy transforming ideas into functional applications while continuously improving my technical and problem-solving skills.
 
-Name:
-Bhumik Desai
+---
 
-Role:
-Computer Science & Engineering Student | AI/ML | Full Stack Developer
+## 🛠️ Tech Stack
 
-College:
-Veer Surendra Sai University of Technology (VSSUT), Burla
+### Languages
+- C
+- C++
+- Python
+- JavaScript
+- TypeScript
 
-Branch:
-Computer Science & Engineering - AI/ML
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
+- Vite
 
-Current Status:
-3rd Year B.Tech Student
+### Backend
+- Node.js
+- Express.js
+- REST APIs
 
-Location:
-Odisha, India
+### Databases
+- MongoDB
+- PostgreSQL
+- Firebase
 
-Short introduction:
+### AI / ML
+- TensorFlow
+- NumPy
+- Pandas
+- Google Gemini API
 
-"Hi! I'm Bhumik, a Computer Science and Engineering student specializing in AI/ML. I enjoy building full-stack web applications, solving DSA problems, and experimenting with AI-powered systems. I love turning ideas into practical products and continuously improving my development skills."
+### Tools & Platforms
+- Git & GitHub
+- VS Code
+- Vercel
+- Render
+- Cloudinary
 
-Hero tagline:
+---
 
-"Building. Learning. Shipping."
+## 🚀 Featured Projects
 
-Secondary tagline:
+### 🧠 PrepAI Studio
+An AI-powered resume and career preparation platform designed to help users analyze resumes and improve their career readiness.
 
-"Full Stack Developer | AI/ML Enthusiast | Problem Solver"
+**Tech Stack:** React, TypeScript, Node.js, Gemini API, Cloudinary
 
-Availability:
-Open to Software Development, Full Stack, AI/ML and Internship Opportunities
+### 🛒 ShopFlow
+A full-stack e-commerce application featuring product browsing, user authentication, cart functionality, and payment integration.
 
-====================================================
-NAVIGATION
-====================================================
+**Tech Stack:** React, Node.js, Express.js, MongoDB, Razorpay
 
-Create a sticky navigation bar at the top.
+### 🌱 EcoTrack
+A sustainability-focused platform that rewards eco-friendly activities with Climate Credits and tracks estimated environmental impact.
 
-Navigation items:
+**Tech Stack:** React, TypeScript
 
-- HOME
-- EXPERIENCE
-- PROJECTS
-- SKILLS
-- EDUCATION
-- CONTACT
+### 🎓 Petiole
+An alumni mentorship platform designed to connect students and alumni for networking, guidance, and career development.
 
-On mobile:
-- Convert the navigation into a hamburger menu.
-- Keep the design visually consistent.
+**Tech Stack:** React, Node.js, MongoDB
 
-Also add a small live date/time widget on the right side similar to the reference design.
+---
 
-====================================================
-HERO / HOME SECTION
-====================================================
+## 🏆 Achievements
 
-Create a two-column hero section.
+- Registered Industrial Design for Smart Bin
+- Google Cloud Arcade Champion 2026
+- 1st Prize — Startup Idea Competition, FTBI, NIT Rourkela
+- Selected for HackNITR, NIT Rourkela
+- Machine Learning Workshop — Techfest, IIT Bombay
+- Data Science and Python Bootcamp Certification
+- Solved 100+ problems on LeetCode
 
-LEFT CARD:
-- Circular profile photo
-- My name: BHUMIK DESAI
-- Developer title:
-  FULL_STACK_DEVELOPER()
-- Location: ODISHA, INDIA
-- Status: 3RD YEAR BTECH STUDENT
-- Mission:
-  "Code. Build. Learn."
+---
 
-Buttons:
-1. DOWNLOAD RESUME
-2. CONTACT ME
+## 💼 Experience & Activities
 
-Below the buttons add social icons:
+- Web Development Internship
+- Technical and Innovation Club Activities
+- Graphic Design and Visual Branding
+- Hackathons and Collaborative Project Development
 
-GitHub
-LinkedIn
-Email
-LeetCode
+---
 
-Make each icon clickable.
+## 🎨 Portfolio Features
 
-RIGHT CARD:
-Large yellow introduction card.
+- Modern Neo-Brutalist UI
+- Responsive Design
+- Projects Showcase
+- Skills and Experience Sections
+- Achievements and Certifications
+- Interactive Blog / Learning Section
+- Contact Form Integration
+- Smooth Navigation and Animations
 
-Heading:
-"Hi people!"
+---
 
-Text:
-"I’m Bhumik, a Computer Science and Engineering student at VSSUT specializing in AI/ML. I build full-stack applications, explore machine learning, and enjoy solving real-world problems through technology."
+## ⚙️ Getting Started
 
-Second paragraph:
-"I have experience working with modern web technologies and backend systems, and I’m continuously improving my DSA, software engineering and AI/ML skills."
+Clone the repository:
 
-Add a prominent white pill/card:
+```bash
+git clone https://github.com/BhumikDesai/modern-retro-dev.git
+```
 
-"🚀 Open to Software Development & AI/ML Opportunities"
+Navigate to the project directory:
 
-Below this, add a retro terminal-style component.
+```bash
+cd modern-retro-dev
+```
 
-Terminal heading:
-"bhumik@portfolio:~$"
+Install dependencies:
 
-Terminal content should animate like a command line.
+```bash
+npm install
+```
 
-Example:
+Start the development server:
 
-$ whoami
-Bhumik Desai
-
-$ focus
-Full Stack Development + AI/ML
-
-$ status
-Building cool things...
-
-====================================================
-EXPERIENCE SECTION
-====================================================
-
-Create a colorful EXPERIENCE section using timeline/cards.
-
-Include:
-
-Web Development Intern
-Internselite
-
-Description:
-"Worked on web development projects and gained practical experience building responsive interfaces and working with modern web technologies."
-
-Also create a section for:
-Project Incharge / Idea Innovation Club
-VSSUT
-
-And:
-Graphic Designing / Entrepreneurship Club
-VSSUT
-
-Use cards with:
-- Role
-- Organization
-- Duration
-- Technologies/skills
-- Short description
-
-Make the cards visually attractive.
-
-====================================================
-PROJECTS SECTION
-====================================================
-
-Create a large colorful PROJECTS section.
-
-Use a responsive grid with 3 cards per row on desktop.
-
-Each project card should contain:
-- Project name
-- Project category
-- Tech stack badges
-- Short description
-- GitHub button
-- Live Demo button
-- Hover animation
-
-Use these projects:
-
-1. SHOPFLOW - E-COMMERCE PLATFORM
-
-Tech:
-React
-Node.js
-Express.js
-MongoDB
-JWT
-Razorpay
-Tailwind CSS
-
-Description:
-"Full-stack e-commerce platform with authentication, product management, cart, orders and online payment integration."
-
-2. PETIOLE - ALUMNI MENTORSHIP PLATFORM
-
-Tech:
-React
-Node.js
-MongoDB
-Express.js
-
-Description:
-"An alumni mentorship platform designed to connect students with alumni for guidance, networking and career opportunities."
-
-3. SMART AMBULANCE ROUTING SYSTEM
-
-Tech:
-React
-Node.js
-Maps API
-Routing
-
-Description:
-"A smart routing solution designed to identify efficient ambulance routes and reduce emergency response time."
-
-4. SMART BIN IoT
-
-Tech:
-IoT
-AWS IoT Core
-Python
-Sensors
-
-Description:
-"An IoT-based smart waste management system for monitoring waste-bin capacity and improving collection efficiency."
-
-5. SMART SCHEDULE MANAGEMENT SYSTEM
-
-Tech:
-React
-Node.js
-MongoDB
-
-Description:
-"A scheduling platform designed to organize academic and personal schedules efficiently."
-
-6. SUSTAINABILITY PROJECT - TEAM ETERNUM
-
-Tech:
-Web Development
-IoT
-Data
-
-Description:
-"A sustainability-focused project developed to address real-world environmental challenges using technology."
-
-For project cards:
-- Make project names large and bold.
-- Use colorful top borders.
-- Add an external-link icon.
-- Add GitHub and Live Demo buttons.
-- Use hover lift animation.
-
-====================================================
-SKILLS SECTION
-====================================================
-
-Create a large pink Skills section similar to the reference screenshot.
-
-Create 6 cards:
-
-1. LANGUAGES
-
-C
-C++
-Python
-JavaScript
-
-2. FRONTEND
-
-HTML5
-CSS3
-JavaScript
-React.js
-Tailwind CSS
-Vite
-React Leaflet
-
-3. BACKEND
-
-Node.js
-Express.js
-REST APIs
-JWT Authentication
-
-4. DATABASES
-
-MongoDB
-MongoDB Atlas
-PostgreSQL
-SQL
-
-5. CORE CS
-
-Data Structures & Algorithms
-OOP
-Operating Systems
-Computer Networks
-DBMS
-
-6. TOOLS & CLOUD
-
-Git
-GitHub
-Postman
-AWS
-Google Cloud
-VS Code
-Vercel
-Render
-Railway
-
-Each skill should appear as a rounded pill/badge.
-
-Use different colors for each category heading.
-
-====================================================
-EDUCATION SECTION
-====================================================
-
-Create an EDUCATION section with colorful cards.
-
-Main education:
-
-Veer Surendra Sai University of Technology (VSSUT), Burla
-
-B.Tech in Computer Science & Engineering (AI/ML)
-
-Status:
-3rd Year
-
-Also include:
-Relevant coursework:
-- Data Structures & Algorithms
-- Object Oriented Programming
-- Operating Systems
-- Computer Networks
-- Database Management Systems
-- Machine Learning
-- Artificial Intelligence
-
-Make this section visually interesting rather than just plain text.
-
-====================================================
-ACHIEVEMENTS SECTION
-====================================================
-
-Add a small achievements/highlights section.
-
-Include:
-
-- Participated in hackathons and startup competitions
-- Worked on alumni mentorship platform "Petiole"
-- Worked on sustainability-focused projects
-- Experience with full-stack development
-- Web development internship experience
-- Active involvement in college innovation/entrepreneurship activities
-
-Use colorful achievement cards.
-
-====================================================
-BLOG / LEARNING SECTION
-====================================================
-
-Create a BLOG / LEARNING section.
-
-Instead of requiring a backend, create static cards that I can edit later.
-
-Example topics:
-
-"How I Built a Full Stack E-Commerce Application"
-
-"Understanding JWT Authentication"
-
-"My Journey from Web Development to AI/ML"
-
-"DSA Preparation as a CSE Student"
-
-"Building and Deploying MERN Applications"
-
-Each card should have:
-- Title
-- Short description
-- Read More button
-
-====================================================
-CONTACT SECTION
-====================================================
-
-Create a bold CONTACT section.
-
-Heading:
-"Let's Build Something."
-
-Text:
-""
-
-Add a contact form:
-
-Name
-Email
-Subject
-Message
-
-Button:
-"SEND MESSAGE →"
-
-Also show:
-
-Email
-GitHub
-LinkedIn
-
-Use a colorful layout with a yellow/pink background.
-
-====================================================
-FOOTER
-====================================================
-
-Create a simple retro-style footer.
-
-Text:
-
-"© 2026 Bhumik Desai"
-
-"Built with React, Tailwind CSS & lots of ☕"
-
-Add social icons.
-
-====================================================
-ANIMATIONS
-====================================================
-
-Add tasteful animations:
-
-- Fade-in sections when scrolling
-- Cards slightly lift on hover
-- Buttons move slightly on hover
-- Project cards have subtle scale animation
-- Smooth navigation scrolling
-- Terminal typing animation
-- Skill badges have subtle hover effects
-- Navigation buttons have hover effects
-
-Do NOT overdo animations.
-
-The site should still feel professional and fast.
-
-====================================================
-RESPONSIVENESS
-====================================================
-
-Desktop:
-- Full two-column layouts
-- 3-column project grid
-- 3-column skills grid
-
-Tablet:
-- 2-column layouts
-
-Mobile:
-- Single-column layout
-- Hamburger menu
-- Cards fit screen width
-- No horizontal scrolling
-- Buttons become full-width where appropriate
-- Profile image remains centered
-- Navigation remains usable
-
-====================================================
-IMPORTANT TECHNICAL REQUIREMENTS
-====================================================
-
-Use reusable React components:
-
-Navbar
-Hero
-Terminal
-Experience
-Projects
-ProjectCard
-Skills
-SkillCard
-Education
-Achievements
-Blog
-Contact
-Footer
-
-Store project and skill information in arrays/objects instead of hardcoding everything into JSX so I can easily modify the content later.
-
-Create a central data/config file if appropriate.
-
-Use Lucide React icons where suitable.
-
-Make buttons and links functional.
-
-Add placeholders for:
-- Resume PDF
-- GitHub URL
-- LinkedIn URL
-- Email
-- Project GitHub URLs
-- Project live URLs
-
-Do not invent fake URLs. Use clearly marked placeholders that I can replace.
-
-SEO:
-- Add a good page title
-- Add meta description
-- Add Open Graph metadata
-- Use semantic HTML
-
-Performance:
-- Optimize images
-- Lazy-load non-critical images
-- Avoid unnecessary libraries
-- Keep the website fast
-
-Most importantly:
-
-MAKE THE FINAL WEBSITE LOOK VERY CLOSE IN VISUAL LANGUAGE TO THE REFERENCE:
-bright blue background + purple navbar + colorful sections + thick black borders + offset shadows + rounded cards + playful typography + retro terminal aesthetic.
-
-But make the actual content, layout details and branding ORIGINAL for Bhumik Desai.
-
-Build the complete website, not just the hero section.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/be3c6fa5-d88f-4f39-9142-2f44c09e0029).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
 npm run dev
 ```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+---
+
+## 📬 Connect With Me
+
+I'm always interested in connecting with developers, exploring new opportunities, collaborating on innovative projects, and learning from the tech community.
+
+- **Portfolio:** https://modern-retro-dev2.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/bhumik-desai-48096b311/
+- **GitHub:** https://github.com/BhumikDesai
+
+---
+
+⭐ If you like my work, feel free to explore my repositories and connect with me!
+
+**Built with passion, creativity, and a love for technology.**
