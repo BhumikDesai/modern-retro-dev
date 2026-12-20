@@ -1,5 +1,6 @@
 import { createServer } from "node:http";
 
+
 const port = Number(process.env["PORT"] ?? 3001);
 const host = process.env["HOST"] ?? "127.0.0.1";
 const frontendOrigin = process.env["FRONTEND_ORIGIN"] ?? "http://localhost:8080";
@@ -11,6 +12,7 @@ function sendJson(response, status, payload) {
     "cache-control": "no-store",
   });
   response.end(JSON.stringify(payload));
+  
 }
 
 function setCors(request, response) {
