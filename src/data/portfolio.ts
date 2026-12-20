@@ -60,7 +60,7 @@ export const links = {
   instagram:
     "https://www.instagram.com/bhumik__desai1508/",
 
-  resume: "/resume.pdf",
+  resume: "resume2.pdf",
 };
 
 export const isConfiguredLink = (url: string) =>
