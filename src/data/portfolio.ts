@@ -319,7 +319,7 @@ export const projects: {
 
     github: "https://github.com/BhumikDesai/bhumiks-shopflow-ecommerce",
 
-    demo: "https://bhumiks-shopflow-ecommerce-12.onrender.com/login",
+    demo: "https://bhumiks-shopflow-ecommerce-12.onrender.com/",
 
     accent: "mint",
      previewImage: "Screenshot 2026-12-20 013932.png",
