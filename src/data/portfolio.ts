@@ -181,7 +181,7 @@ export const experience: {
     "Built a full-stack e-commerce application using React, Node.js, Express and MongoDB. Implemented authentication, authorization and payment gateway integration.",
   accent: "grape",
   image: "Screenshot 2026-12-20 031117.png",
-  certificate: "/certificates/internselite-certificate.pdf",
+  certificate: "internselite.pdf",
 },
 
   {
@@ -199,7 +199,7 @@ export const experience: {
     "Gained exposure to Machine Learning concepts and practical applications while developing project management, team coordination and leadership skills. Learned how technology-driven solutions can address real-world industrial challenges.",
   accent: "lemon",
   image: "Screenshot 2026-12-20 031805.png",
-  certificate: "/certificates/sail-certificate.pdf",
+  certificate: "sail.pdf",
 },
   {
   role: "Graphic Designer",
@@ -498,7 +498,7 @@ export const skills: {
       "React.js",
       "Tailwind CSS",
       "Vite",
-      "React Leaflet",
+      
     ],
   },
 
@@ -513,7 +513,7 @@ export const skills: {
       "REST APIs",
       "JWT Authentication",
       "Multer",
-      "Cloudinary",
+      
     ],
   },
 
@@ -584,10 +584,8 @@ export const skills: {
       "GitHub",
       "Postman",
       "VS Code",
-      "AWS",
       "Google Cloud",
       "Vercel",
-      "Render",
       "Railway",
     ],
   },
@@ -626,42 +624,58 @@ export const education = {
 
 export const achievements: {
   title: string;
+  image?: string;
+certificate?: string;
+description?: string;
   accent: Accent;
 }[] = [
-  {
+ {
     title:
       "Registered Industrial Design — Smart Bin (Set), Design No. 491097-001, Patent Office, Government of India. Co-registrant in a team of 7.",
     accent: "lemon",
+    image: "Registered Industrial Design Achievement.png",
+    certificate: "patient.pdf",
   },
   {
     title:
       "Google Cloud Arcade Champion (2026) — Earned 95 points.",
     accent: "sky",
+    image: "Google Cloud Arcade Champion 2026.png",
+    certificate: "/certificates/google-cloud-arcade.pdf",
   },
   {
     title:
-      "1st Prize — Startup Idea Competition, FTBI, NIT Rourkela.",
+      "1st Prize to our team — Startup Idea Competition, FTBI, NIT Rourkela.",
     accent: "mint",
+    image: "1st Prize Achievement Banner.png",
+    certificate: "nit rkl ftbi.pdf",
   },
   {
     title:
       "Selected for HackNITR, NIT Rourkela — Among the top 10 teams from VSSUT.",
     accent: "grape",
+    image: "Selected for HackNITR.png",
+    certificate: "hack nitr",
   },
   {
     title:
       "Machine Learning Workshop Certificate — Techfest, IIT Bombay (December 2025).",
-    accent: "bubblegum",
+    accent: "sky",
+    image: "Machine Learning Workshop Achievement.png",
+    certificate: "iitb.pdf",
   },
   {
     title:
       "Data Science and Python Bootcamp Certification — CodeWithHarry (2026).",
     accent: "tangerine",
+    image: "CodeWithHarry Data Science Course Badge.png",
+    certificate: "The_Ultimate_Job_Ready_Data_Science_Course_Certificate (1).pdf",
   },
   {
     title:
       "Solved 80+ problems on LeetCode.",
-    accent: "sky",
+    accent: "tangerine",
+    image: "public/LeetCode Problem Solver Milestone.png",
   },
 ];
 
@@ -682,107 +696,335 @@ export const blogPosts: {
     paragraphs: string[];
   }[];
 }[] = [
-
   {
-    title: "Building PrepAI Studio",
-
+    title: "Building PrepAI Studio: An AI-Powered Career Platform",
     excerpt:
-      "My experience building an AI-powered resume analysis and career preparation platform.",
-
-    readingTime: 3,
-
+      "My experience building an AI-based resume analysis and career preparation platform using React, TypeScript, Node.js, Cloudinary and Gemini.",
+    readingTime: 6,
     accent: "grape",
-
     sections: [
       {
-        heading: "The idea",
-
+        heading: "The idea behind PrepAI Studio",
         paragraphs: [
-          "PrepAI Studio is designed to help students improve their placement preparation through AI-powered resume analysis and career tools.",
-          "The goal is to combine practical software engineering with generative AI to create a useful student-focused platform.",
+          "I wanted to build a platform that could help students improve their resumes and prepare more effectively for placements. Many students struggle to understand how recruiters evaluate resumes and what skills they should improve.",
+          "PrepAI Studio started as an attempt to combine resume analysis, ATS scoring and AI-powered feedback into a single application.",
         ],
       },
-
       {
         heading: "Building the backend",
-
         paragraphs: [
-          "The backend uses TypeScript, Node.js, Express and MongoDB. Resume uploads and storage are handled using Multer and Cloudinary.",
-          "Gemini AI services are used to generate resume analysis and feedback.",
+          "I used Node.js with TypeScript to structure the backend into controllers, routes, services, models and utility functions. This helped me keep the application organized and easier to maintain.",
+          "Cloudinary was used for resume file handling, while the backend managed parsing, analysis and communication with AI services.",
         ],
       },
-
+      {
+        heading: "Integrating AI",
+        paragraphs: [
+          "Integrating Google's Gemini API was one of the most interesting parts of the project. I explored how AI could analyze resume content and provide structured feedback about strengths, weaknesses and areas for improvement.",
+          "This project helped me understand how AI APIs can be integrated into real applications rather than remaining isolated experiments.",
+        ],
+      },
       {
         heading: "What I learned",
-
         paragraphs: [
-          "Building PrepAI helped me understand how to connect AI services with a full-stack application, structure backend services and handle uploaded documents.",
+          "PrepAI Studio taught me about backend architecture, file uploads, API integration, TypeScript, environment variables and handling real development errors.",
+          "It also helped me understand that building an AI product requires more than a model. The surrounding user experience, data flow and reliability are equally important.",
         ],
       },
     ],
   },
-
   {
-    title: "Building Full Stack Applications",
-
+    title: "Building Full-Stack Applications with MERN",
     excerpt:
-      "Lessons from developing frontend interfaces, backend APIs and database-driven applications.",
-
-    readingTime: 3,
-
+      "Lessons from developing complete web applications with React, Node.js, Express and MongoDB, from frontend interfaces to backend APIs.",
+    readingTime: 5,
+    accent: "lemon",
+    sections: [
+      {
+        heading: "Moving beyond frontend development",
+        paragraphs: [
+          "Building frontend interfaces was my starting point, but I wanted to understand how complete applications work behind the scenes. This motivated me to explore full-stack development.",
+          "The MERN stack gave me a practical way to connect user interfaces, server-side logic, APIs and database operations.",
+        ],
+      },
+      {
+        heading: "Understanding the architecture",
+        paragraphs: [
+          "React handles the frontend and user interactions, while Node.js and Express provide the backend APIs. MongoDB stores application data and allows the backend to retrieve and update records.",
+          "Understanding how these layers communicate helped me move from building static interfaces to creating applications with real functionality.",
+        ],
+      },
+      {
+        heading: "Working with authentication and APIs",
+        paragraphs: [
+          "Authentication, form validation, API requests and database operations introduced me to challenges that do not appear in frontend-only projects.",
+          "I learned the importance of separating responsibilities, handling errors properly and keeping sensitive configuration values in environment variables.",
+        ],
+      },
+      {
+        heading: "Lessons from development",
+        paragraphs: [
+          "Full-stack development taught me to debug systematically. Sometimes the issue was in the frontend, sometimes in the API response, and sometimes in the database configuration.",
+          "The biggest takeaway was that a successful application depends on how well all its components work together.",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Exploring Low-Code Development with Zoho Creator",
+    excerpt:
+      "How working with Zoho Creator introduced me to workflow automation, business requirements, forms, reports and application logic.",
+    readingTime: 5,
     accent: "mint",
-
     sections: [
       {
-        heading: "Frontend and backend",
-
+        heading: "A different approach to development",
         paragraphs: [
-          "A full-stack application requires more than a good interface. The frontend, backend and database must work together to deliver a consistent user experience.",
+          "Traditional software development involves writing code for almost every feature. Low-code platforms offer another approach by providing visual tools for building applications and automating workflows.",
+          "Exploring Zoho Creator helped me understand how business applications can be developed using forms, reports, relationships and custom logic.",
         ],
       },
-
       {
-        heading: "API development",
-
+        heading: "Designing data-driven applications",
         paragraphs: [
-          "Working with Node.js and Express helped me understand API design, request handling, authentication and database operations.",
+          "I worked with forms containing structured information, lookup fields, relationships and reports. Designing these elements required understanding how data should flow between different parts of an application.",
+          "This made me think more carefully about database structure, validation and how users interact with business systems.",
         ],
       },
-
       {
-        heading: "Deployment",
-
+        heading: "Workflow automation",
         paragraphs: [
-          "Deploying applications using platforms such as Vercel, Render and Railway helped me understand production configuration and environment variables.",
+          "Automation scripts can respond to user actions, fetch related records, calculate values and update fields. This showed me how repetitive business tasks can be handled more efficiently.",
+          "Debugging workflow scripts also helped me understand the importance of field names, data types and execution context.",
+        ],
+      },
+      {
+        heading: "Connecting development with business needs",
+        paragraphs: [
+          "Low-code development taught me that building software is not only about writing code. Understanding requirements, users and business processes is equally important.",
+          "It gave me a broader perspective on application development and how technology can solve practical organizational problems.",
         ],
       },
     ],
   },
-
   {
-    title: "Exploring Low-Code Development with Zoho",
-
+    title: "Integrating Generative AI into Web Applications",
     excerpt:
-      "Learning how application logic and workflow automation can simplify business processes.",
-
-    readingTime: 2,
-
-    accent: "sky",
-
+      "My exploration of Gemini APIs and how generative AI can make web applications more interactive, useful and intelligent.",
+    readingTime: 5,
+    accent: "bubblegum",
     sections: [
       {
-        heading: "Working with Zoho Creator",
-
+        heading: "From AI experiments to applications",
         paragraphs: [
-          "Zoho Creator provides a low-code environment for building applications using forms, reports and workflows.",
+          "Generative AI became especially interesting to me when I started exploring how it could be integrated into applications people actually use.",
+          "Instead of simply sending prompts to an AI model, I wanted to understand how a frontend, backend and AI service could work together.",
         ],
       },
-
       {
-        heading: "Deluge and automation",
-
+        heading: "Connecting APIs with the backend",
         paragraphs: [
-          "Working with Deluge helps implement application logic, automate workflows and manage records based on business requirements.",
+          "I explored Google's Gemini API through backend services. The server receives user input, processes the request and communicates with the AI model before returning a response to the frontend.",
+          "Keeping API calls on the backend also helps protect credentials and gives the application more control over request handling.",
+        ],
+      },
+      {
+        heading: "Challenges I encountered",
+        paragraphs: [
+          "Working with AI APIs introduced challenges such as model availability, quota limits, response formatting and error handling.",
+          "These issues taught me to design applications that handle failed requests gracefully instead of assuming every API call will succeed.",
+        ],
+      },
+      {
+        heading: "What AI integration taught me",
+        paragraphs: [
+          "AI features become valuable when they solve a clear problem and fit naturally into an application's workflow.",
+          "I learned that reliable AI-powered products need good prompts, structured outputs, validation and a thoughtful user experience.",
+        ],
+      },
+    ],
+  },
+  {
+    title: "ShopFlow: Building an E-Commerce Application",
+    excerpt:
+      "A look into building ShopFlow, a full-stack shopping application featuring product browsing, authentication, cart functionality and payment integration.",
+    readingTime: 6,
+    accent: "tangerine",
+    sections: [
+      {
+        heading: "Building a shopping experience",
+        paragraphs: [
+          "ShopFlow was an opportunity to explore how a modern e-commerce application works. I wanted to build a complete shopping flow rather than just a collection of product cards.",
+          "The project combines a React frontend with a Node.js, Express and MongoDB backend.",
+        ],
+      },
+      {
+        heading: "Core application features",
+        paragraphs: [
+          "The application includes user authentication, product browsing, cart management and order-related functionality. These features helped me understand how frontend state connects with backend data.",
+          "I focused on making the interface intuitive while keeping the application logic organized.",
+        ],
+      },
+      {
+        heading: "Exploring payment integration",
+        paragraphs: [
+          "Integrating Razorpay introduced me to the additional steps involved in handling payments, including creating payment orders and communicating with a payment service.",
+          "It helped me understand why payment flows require careful backend validation and secure handling rather than trusting frontend data alone.",
+        ],
+      },
+      {
+        heading: "Deployment and debugging",
+        paragraphs: [
+          "Deploying the application introduced challenges involving environment variables, database connectivity, API URLs and production configuration.",
+          "ShopFlow helped me understand how development and production environments differ and why deployment is an important part of building software.",
+        ],
+      },
+    ],
+  },
+  {
+    title: "My Journey with DSA and Problem Solving",
+    excerpt:
+      "How practicing data structures and algorithms is improving my logical thinking, coding discipline and preparation for software engineering interviews.",
+    readingTime: 5,
+    accent: "sky",
+    sections: [
+      {
+        heading: "Why I started focusing on DSA",
+        paragraphs: [
+          "As a computer science student interested in software engineering roles, I realized that building projects and solving algorithmic problems develop different but complementary skills.",
+          "Data structures and algorithms help me understand how to solve problems efficiently and reason about performance.",
+        ],
+      },
+      {
+        heading: "Learning through practice",
+        paragraphs: [
+          "I have been practicing problems involving arrays, strings, searching, sorting, recursion and other fundamental topics.",
+          "Each problem gives me an opportunity to explore different approaches, compare their complexity and improve my implementation.",
+        ],
+      },
+      {
+        heading: "Understanding patterns",
+        paragraphs: [
+          "One important lesson has been that many coding problems share common patterns. Recognizing approaches such as two pointers, sliding windows and binary search makes problem solving more structured.",
+          "Rather than memorizing solutions, I try to understand why an approach works and when it can be applied.",
+        ],
+      },
+      {
+        heading: "Consistency over shortcuts",
+        paragraphs: [
+          "DSA preparation requires patience. Some problems take much longer than expected, and revisiting concepts is a normal part of the process.",
+          "My goal is to keep improving my problem-solving ability through consistent practice and a stronger understanding of fundamentals.",
+        ],
+      },
+    ],
+  },
+  {
+    title: "From Hackathon Idea to Team Project",
+    excerpt:
+      "What I learned about turning an initial idea into a practical project through teamwork, rapid development and collaborative problem solving.",
+    readingTime: 5,
+    accent: "grape",
+    sections: [
+      {
+        heading: "Starting with a problem",
+        paragraphs: [
+          "Hackathons provide an opportunity to explore ideas that solve practical problems. The challenge is not only coming up with an idea but also identifying what can realistically be built within the available time.",
+          "I learned to begin by understanding the problem, identifying users and defining the most important features.",
+        ],
+      },
+      {
+        heading: "Building with a team",
+        paragraphs: [
+          "Collaborative development requires clear communication and dividing work into manageable tasks. Different team members can focus on frontend development, backend logic, research and presentation.",
+          "Working together also means integrating everyone's contributions and resolving issues when different parts of the application do not work as expected.",
+        ],
+      },
+      {
+        heading: "Choosing what to build first",
+        paragraphs: [
+          "A hackathon project cannot include every possible feature. Focusing on the core functionality helps create a working prototype before spending time on additional improvements.",
+          "This approach makes it easier to demonstrate the idea and explain its value to judges or potential users.",
+        ],
+      },
+      {
+        heading: "Lessons beyond coding",
+        paragraphs: [
+          "Hackathons helped me appreciate the importance of teamwork, planning, adaptability and communicating technical ideas.",
+          "They also taught me that a strong project is not defined only by its code, but by the problem it solves and how clearly its solution can be demonstrated.",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Learning React by Building Real Interfaces",
+    excerpt:
+      "My experience learning React through projects, reusable components, state management and responsive UI development.",
+    readingTime: 5,
+    accent: "lemon",
+    sections: [
+      {
+        heading: "Learning by building",
+        paragraphs: [
+          "React became easier to understand when I started using it to build actual interfaces. Concepts such as components, props and state made more sense when connected to visible features.",
+          "Building project pages, forms and interactive components helped me learn how frontend applications are structured.",
+        ],
+      },
+      {
+        heading: "Reusable components",
+        paragraphs: [
+          "Breaking an interface into smaller components helps keep code organized and makes it easier to reuse common elements.",
+          "Instead of repeating the same markup, I can create components that accept different data and display consistent UI elements.",
+        ],
+      },
+      {
+        heading: "Managing state and interactions",
+        paragraphs: [
+          "State management is essential for features such as forms, modals, filters and interactive dashboards. React hooks helped me understand how components respond to changes in data.",
+          "I also learned to think about loading states, validation and user feedback when building interactive features.",
+        ],
+      },
+      {
+        heading: "Making interfaces responsive",
+        paragraphs: [
+          "A good interface should work across different screen sizes. Tailwind CSS helped me experiment with responsive layouts and consistent styling.",
+          "I continue to explore how visual design, accessibility and component structure contribute to a better frontend experience.",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Deploying Projects: What Changes After Local Development?",
+    excerpt:
+      "Lessons from deploying full-stack projects and handling production configuration, environment variables, database access and debugging.",
+    readingTime: 5,
+    accent: "mint",
+    sections: [
+      {
+        heading: "The difference between local and production",
+        paragraphs: [
+          "An application working perfectly on a local machine does not guarantee that it will work after deployment. Production environments introduce different configurations, network conditions and access requirements.",
+          "Deploying my projects helped me understand the practical side of delivering software beyond the development environment.",
+        ],
+      },
+      {
+        heading: "Environment variables and configuration",
+        paragraphs: [
+          "Applications often rely on API keys, database connection strings and service configuration. These values need to be managed carefully across development and production environments.",
+          "I learned to use environment variables and verify that the correct configuration is available when the application starts.",
+        ],
+      },
+      {
+        heading: "Debugging deployment issues",
+        paragraphs: [
+          "Common deployment problems include incorrect API URLs, database access restrictions, build errors and missing configuration values.",
+          "Reading logs and checking each part of the application systematically helped me identify problems more efficiently.",
+        ],
+      },
+      {
+        heading: "A valuable development lesson",
+        paragraphs: [
+          "Deployment made me realize that software development includes testing, configuration, monitoring and troubleshooting in addition to writing code.",
+          "Being able to deploy a project and make it accessible to others is an important step toward building complete and practical applications.",
         ],
       },
     ],
