@@ -675,7 +675,7 @@ description?: string;
     title:
       "Solved 80+ problems on LeetCode.",
     accent: "tangerine",
-    image: "public/LeetCode Problem Solver Milestone.png",
+    image: "LeetCode Problem Solver Milestone.png",
   },
 ];
 
