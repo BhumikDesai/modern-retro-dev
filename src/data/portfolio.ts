@@ -55,12 +55,12 @@ export const links = {
   linkedin:
     "https://www.linkedin.com/in/bhumik-desai-48096b311/",
 
-  leetcode: "REPLACE_ME_LEETCODE_URL",
+  leetcode: "https://leetcode.com/u/bhumikdesai2004/",
 
   instagram:
     "https://www.instagram.com/bhumik__desai1508/",
 
-  resume: "resume2.pdf",
+  resume: "bhumikmyself.pdf",
 };
 
 export const isConfiguredLink = (url: string) =>
@@ -641,7 +641,7 @@ description?: string;
       "Google Cloud Arcade Champion (2026) — Earned 95 points.",
     accent: "sky",
     image: "Google Cloud Arcade Champion 2026.png",
-    certificate: "/certificates/google-cloud-arcade.pdf",
+    certificate: "arcade-journey-is20-186-bhumik-desai-95-points (1).pdf",
   },
   {
     title:
@@ -673,7 +673,7 @@ description?: string;
   },
   {
     title:
-      "Solved 80+ problems on LeetCode.",
+      "Solved 100+ problems on LeetCode.",
     accent: "tangerine",
     image: "LeetCode Problem Solver Milestone.png",
   },
