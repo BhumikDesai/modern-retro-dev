@@ -58,7 +58,7 @@ export function Hero() {
 
           <div className="mt-6 grid gap-3">
             <a
-              href="resume2.pdf"
+              href="bhumikmyself.pdf"
               download="Bhumik_Desai_Resume.pdf"
               className="brut brut-press flex items-center justify-center gap-2 rounded-full bg-mint px-5 py-3 text-sm font-extrabold uppercase"
             >
